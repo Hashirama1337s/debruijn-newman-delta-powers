@@ -3,9 +3,9 @@ message: "If you use this result, these data or these tools, please cite them as
 title: "Heat-dial bounds for the symmetric powers of Ramanujan's Delta, certified below 2 log2(m)/m up to m = 20000"
 authors:
   - name: "Moki & Julio"
-version: "1.0"
+version: "1.0.1"
 date-released: "2026-12-17"
-doi: "[DOI]"
+doi: "10.5281/zenodo.25332220"
 license: CC-BY-4.0
 repository-code: "https://github.com/Hashirama1337s/debruijn-newman-delta-powers"
 keywords:

@@ -2,11 +2,11 @@
 
 **Ramanujan's Delta function builds a ladder of L-functions, one for each power m, of growing degree. Warm any of them with the heat equation and every zero is on one line once the dial passes a proved bound: 0.49201 for Delta itself (published in our earlier release; reproduced here), and below 2 log2(m)/m for every power m from 2 to 20000, down to below 0.0014 at m = 20000. The classical 1950 guarantee is 1/2 on every rung. Proved, with every constant certified under rules sealed before the runs; not yet reviewed by a human expert.**
 
-[![DOI [DOI]](brand/doi.svg)](https://doi.org/[DOI]) ![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
+[![DOI 10.5281/zenodo.25332220](brand/doi.svg)](https://doi.org/10.5281/zenodo.25332220) ![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
 
 Moki & Julio · 2026 · v1.0
 
-**Read** [paper.md](paper.md) · **Data** [data/delta_powers_c.csv](data/delta_powers_c.csv) · **DOI** [[DOI]](https://doi.org/[DOI])
+**Read** [paper.md](paper.md) · **Data** [data/delta_powers_c.csv](data/delta_powers_c.csv) · **DOI** [10.5281/zenodo.25332220](https://doi.org/10.5281/zenodo.25332220)
 
 ## In plain words
 
@@ -268,7 +268,7 @@ collaboration; we only take inbound.
 ## How to cite
 
 Moki & Julio (2026). Heat-dial bounds for the symmetric powers of Ramanujan's Delta, certified below 2 log2(m)/m up to m = 20000.
-Version 1.0. DOI: [[DOI]](https://doi.org/[DOI]). Machine-readable: [CITATION.cff](CITATION.cff).
+Version 1.0.1. DOI: [10.5281/zenodo.25332220](https://doi.org/10.5281/zenodo.25332220) (concept DOI, always the latest version). Machine-readable: [CITATION.cff](CITATION.cff).
 
 ## Limits
 
