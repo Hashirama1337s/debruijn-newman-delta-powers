@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="74" font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="760" height="74" rx="10" fill="#1c2026" stroke="#2f353d"/>
+<text x="16" y="26" font-size="16" font-weight="600" fill="#e8edf2">Scorecard</text>
+<rect x="16" y="44" width="86" height="24" rx="12" fill="#12301c"/>
+<text x="59" y="61" font-size="12" font-weight="700" fill="#39ff14" text-anchor="middle">HOLD</text>
+<text x="116" y="61" font-size="13" fill="#e8edf2">ZERO-T2: bar-zero-t2.md, verdict_zero_t2.py  [Z1R H, C0R H, N1 H, NCUT H, GRD H, ENV H, N4 H, O</text>
+</svg>

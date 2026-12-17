@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this result, these data or these tools, please cite them as below. Text, data and figures: CC BY 4.0. Code (reproduce/, tools/, figures/make_figures.py): MIT."
+title: "Heat-dial bounds for the symmetric powers of Ramanujan's Delta, certified below 2 log2(m)/m up to m = 20000"
+authors:
+  - name: "Moki & Julio"
+version: "1.0"
+date-released: "2026-12-17"
+doi: "[DOI]"
+license: CC-BY-4.0
+repository-code: "https://github.com/Hashirama1337s/debruijn-newman-delta-powers"
+keywords:
+  - de Bruijn-Newman constant
+  - heat flow
+  - symmetric power L-functions
+  - Ramanujan Delta function
+  - automorphic L-functions
+  - zeros of L-functions
+  - Riemann hypothesis
+  - certified computation
+  - interval arithmetic
+  - pre-registered tests
+abstract: >-
+  For Ramanujan's Delta function and every m from 1 to 20000, the de Bruijn-Newman constant of the symmetric power
+  L-function L(s, Sym^m Delta) (degree m + 1, conductor 1) satisfies Lambda <= c_m, in the scale where de Bruijn's 1950
+  bound is 1/2: c_1 <= 0.49201 for Delta, c_m strictly decreasing for m = 1 to 16, and c_m < 2 log2(m)/m for every m
+  from 2 to 20000, with max c_m m / log2(m) = 1.9142343 at m = 19483 and c_20000 <= 0.00136481. The proof runs a
+  published degree-free contraction chain with a complex-saddle far-field lemma; the only coefficient inputs are
+  Deligne's bound and Newton-Thorne symmetric power functoriality. At fixed measuring height 17 the method works to
+  m = 280 and is certified to fail at m = 320; a height rising like log2(m) removes that wall up to m = 20000. Three computations ran
+  under pass/fail bars sealed before the runs, all held. Not yet reviewed by a human expert.

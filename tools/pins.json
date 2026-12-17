@@ -1,0 +1,200 @@
+{
+ "note": "Pins of the shipped lab files: sha256 of the lab original (restored bytes for path-patched copies). Every pin with a seal_id equals the ledger pin of that seal (sealed file, pinned instrument or settled result file).",
+ "pins": [
+  {
+   "path": "reproduce/symm/cc/bar-symm.md",
+   "sha256": "f93c934f872bc43d11e81ffd418eb5c3147e4bb0cc4b66d674d288e67a329422",
+   "source": "sealed bar",
+   "seal_id": "d3c2583aa5"
+  },
+  {
+   "path": "reproduce/symm/cc/cc-spec-symm-sealed.md",
+   "sha256": "6985ce376bf3a7ba8b2281fb946c8faac5b8cd9d2a309d151ac5516daf11c302",
+   "source": "sealed computation spec",
+   "seal_id": "d3c2583aa5"
+  },
+  {
+   "path": "reproduce/symm/cc/lemma-symm-sealed.md",
+   "sha256": "cba9df96557ece2e0cbe80e54db8a090b9af472cf8ba5369d721a97ddeb38f17",
+   "source": "sealed lemma",
+   "seal_id": "d3c2583aa5"
+  },
+  {
+   "path": "reproduce/symm/cc/verdict_symm.py",
+   "sha256": "3e2434578acb549ff9dc160d04ab9786cce71af39657d5e9dc46c485cdfdf6c3",
+   "source": "sealed scorer",
+   "seal_id": "d3c2583aa5"
+  },
+  {
+   "path": "reproduce/symm/cc/symm_engine.py",
+   "sha256": "bd20672c42199d6b86ad2e5c5b812e938b15b723ff72a33353a837ef2706c737",
+   "source": "pinned instrument",
+   "seal_id": "d3c2583aa5"
+  },
+  {
+   "path": "reproduce/symm/cc/symm_theta.py",
+   "sha256": "120c5ea49b1a630e22f5c9d1bb24a5f1aad081f3eabcbff3a8d9ef3e602918b3",
+   "source": "pinned instrument",
+   "seal_id": "d3c2583aa5"
+  },
+  {
+   "path": "reproduce/symm/cc/symm_controls.py",
+   "sha256": "3c8f600719a52ed54a9447fa3a575135e7cfcbb5c97af15ae7889148a1bbac73",
+   "source": "pinned instrument",
+   "seal_id": "d3c2583aa5"
+  },
+  {
+   "path": "reproduce/symm/cc/symm_tables.py",
+   "sha256": "07cfad14f8be4eabe42c409117d6bc1e468c517818297b82436f6f56647ed4b9",
+   "source": "pinned instrument",
+   "seal_id": "d3c2583aa5"
+  },
+  {
+   "path": "reproduce/symm/cc/run_symm.sh",
+   "sha256": "5d88e7c39be3c2ac38bac421e11d3e3bcac12b93079c9925bcdaf8717a2b1d73",
+   "source": "pinned driver",
+   "seal_id": "d3c2583aa5"
+  },
+  {
+   "path": "reproduce/symm/cc/symm_sha256.txt",
+   "sha256": "a45da2837301605573efe4d7ef08d992b1a57fe0e8a7d54457e57ec70535f0c9",
+   "source": "instrument hash list read by the engine"
+  },
+  {
+   "path": "reproduce/symm/cc/runs/main/final.log",
+   "sha256": "cb7aa6c54a362ba3e0816ec85956710f66d42fe7605a9d7d05ee99b4093f69f4",
+   "source": "scored verdict log (pinned in the ZERO-T1 driver)",
+   "seal_id": "d3c2583aa5"
+  },
+  {
+   "path": "reproduce/symm/cc/runs/main/verdict_symm.json",
+   "sha256": "0594bf986c7b5471f04da1882dba3f268ef4a3ef7febefeecbb6abd0f54e4b1a",
+   "source": "settled result file (ledger)",
+   "seal_id": "d3c2583aa5"
+  },
+  {
+   "path": "reproduce/symm/cc/runs/main/D_perdegree.json",
+   "sha256": "9a5938acd15668570177382739a2129c8b2ed48b22861d36fd45363574f3380d",
+   "source": "per-degree table m = 17..280 (pinned in the ZERO-T1 driver)",
+   "seal_id": "d3c2583aa5"
+  },
+  {
+   "path": "reproduce/zero/cc/BAR-ZERO-T1.md",
+   "sha256": "a31966a682d9267ad3a88f21a41ce373b1077995c9e024962bbe24fa94254a1c",
+   "source": "sealed bar",
+   "seal_id": "91bf8e4867"
+  },
+  {
+   "path": "reproduce/zero/cc/verdict_zero_t1.py",
+   "sha256": "833d4b2ceb0d23b1f44dec73fb9b42b78fc025554c0b0c59399ac8abf0f61ca7",
+   "source": "sealed scorer",
+   "seal_id": "91bf8e4867"
+  },
+  {
+   "path": "reproduce/zero/cc/run_zero_t1.sh",
+   "sha256": "d0ed2aa100bc83ade3a3744a26ed7de1f91430103e7a17af04f35a2123101f3e",
+   "source": "pinned driver",
+   "seal_id": "91bf8e4867"
+  },
+  {
+   "path": "reproduce/zero/cc/parsecheck_t1.py",
+   "sha256": "4b27b6d032b6eb831074825e247b8f3f9bdb6e691a81cc9c14caca848d7a16a8",
+   "source": "pinned driver helper",
+   "seal_id": "91bf8e4867"
+  },
+  {
+   "path": "reproduce/zero/cc/n4_plant_t1.py",
+   "sha256": "3a3b37f2b50b2e8db273ec5d4c3d8681869c3f23cf0e29286e19c754e667b002",
+   "source": "pinned plant wrapper",
+   "seal_id": "91bf8e4867"
+  },
+  {
+   "path": "reproduce/zero/cc/runs/t1/verdict.out",
+   "sha256": "ca4a7f1b1bc64ea11b04354bf15fb3a05c2ecc8b67640b3febe31c4392c7cdef",
+   "source": "verdict printout"
+  },
+  {
+   "path": "reproduce/zero/cc/runs/t1/verdict_zero_t1.json",
+   "sha256": "2f39e252e0448236858d8a7740604507bf48be55c677b6c57a90d037e4213f5c",
+   "source": "settled result file (ledger)",
+   "seal_id": "91bf8e4867"
+  },
+  {
+   "path": "reproduce/zero/cc/runs/t1/run.log",
+   "sha256": "9cd42da494ed93a2e138c90762b18c1d3d409ece8abf37a9b654dd6a64f316bc",
+   "source": "run log"
+  },
+  {
+   "path": "reproduce/zero/t2/BAR-ZERO-T2.md",
+   "sha256": "e9f74cabc8f787cb267727ca856d0e40a2458ed6536d8c554d1804dc74cda983",
+   "source": "sealed bar",
+   "seal_id": "d4cbbd0c54"
+  },
+  {
+   "path": "reproduce/zero/t2/verdict_zero_t2.py",
+   "sha256": "5263b0632e5e571e8c865da07556355e7473857d1289c0fe71123f64eacb3ba5",
+   "source": "sealed scorer",
+   "seal_id": "d4cbbd0c54"
+  },
+  {
+   "path": "reproduce/zero/t2/LEMMA-ZERO-amend1.md",
+   "sha256": "a2d77e62762084081c82c38454922fdbab2d7ac67ef8187c5a49e39bfe7b3e49",
+   "source": "pinned lemma amendment",
+   "seal_id": "d4cbbd0c54"
+  },
+  {
+   "path": "reproduce/zero/t2/zero_engine.py",
+   "sha256": "123aeddf090b0c43cb73d7cceef65188f252f89a5b55c1bdcf33046f026b9abf",
+   "source": "pinned instrument",
+   "seal_id": "d4cbbd0c54"
+  },
+  {
+   "path": "reproduce/zero/t2/zero_tables.py",
+   "sha256": "d08a34a63090da0c69346234cca7079f772f3dcd6c3a0d31549d47e9cd802971",
+   "source": "pinned driver",
+   "seal_id": "d4cbbd0c54"
+  },
+  {
+   "path": "reproduce/zero/t2/run_zero_t2.sh",
+   "sha256": "6714850817fe577121a0d012c12655b4150e41b3ae988a3039a219956eb7d7e4",
+   "source": "pinned run script",
+   "seal_id": "d4cbbd0c54"
+  },
+  {
+   "path": "reproduce/zero/t2/runs/t2/verdict.out",
+   "sha256": "d3cfa40bf65b13d5dc19e9c7d1c7af1b15e1588c0fb86f9b7a65f4f4713b236d",
+   "source": "verdict printout"
+  },
+  {
+   "path": "reproduce/zero/t2/runs/t2/verdict_zero_t2.json",
+   "sha256": "e199bed8c49e7a0bf66dfbab8bef8287472ec0cbccf6983fe11423759cb06865",
+   "source": "settled result file (ledger)",
+   "seal_id": "d4cbbd0c54"
+  },
+  {
+   "path": "reproduce/zero/t2/runs/t2/run.log",
+   "sha256": "8cb8be56889b217219dbd5b868820d389a5d7adc23a84bf887302a1eb0ed0df3",
+   "source": "run log"
+  },
+  {
+   "path": "reproduce/zero/t2/runs/t2/units/T2_table.json",
+   "sha256": "203e7d70fd934e0cb9879cca4a7779c6db8729de47d53393271a6162e8c55bf9",
+   "source": "per-degree table m = 281..20000, written by zero_tables.py --what TABLE"
+  },
+  {
+   "path": "reproduce/zero/release_checks/lawcheck.py",
+   "sha256": "36687bf3fb52aba75263b4e83b8c51a5ef910046b317c4eeec59e424bc8ceccf",
+   "source": "release check: the rate law on m = 2..280"
+  },
+  {
+   "path": "reproduce/zero/release_checks/lawcheck_2_280.out",
+   "sha256": "7beed743b1910d8b1bed97b962d0d1de33ace8bd82ea23bdc495e2971cef7b0c",
+   "source": "its output"
+  },
+  {
+   "path": "reproduce/zero/release_checks/BLIND-T2-COMPARE.md",
+   "sha256": "fc347872ed949d97fba439766429ba07a88282a39703ea29c003df4f88a00a3a",
+   "source": "release gate of the rate run (sealed in BAR-ZERO-T2): float recomputation at m = 1023 and 19999"
+  }
+ ]
+}

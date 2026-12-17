@@ -1,0 +1,675 @@
+{
+ "note": "Every printed headline number, written by tools/build_data.py from the result files; see 'checks'.",
+ "values": {
+  "c_1": {
+   "value": "0.4920076683",
+   "note": "Delta itself, height 17"
+  },
+  "T_1": {
+   "value": "0.49201",
+   "note": "sealed threshold at m = 1"
+  },
+  "c_2": {
+   "value": "0.4849328456",
+   "note": "height 17"
+  },
+  "c_12": {
+   "value": "0.3829575024",
+   "note": "height 17"
+  },
+  "c_16": {
+   "value": "0.3483016841",
+   "note": "height 17"
+  },
+  "c_280": {
+   "value": "0.04983003060",
+   "note": "height 17"
+  },
+  "c_20000": {
+   "value": "0.00136481",
+   "note": "height 30"
+  },
+  "rate_max_281_20000": {
+   "value": "1.9142343",
+   "note": "max over m = 281..20000 of c_m m / log2 m"
+  },
+  "rate_argmax": {
+   "value": 19483,
+   "note": "degree where the maximum is reached (recomputed from the rows)"
+  },
+  "rate_max_2_280": {
+   "value": "1.7502",
+   "note": "max over m = 2..280 of c_m m / log2 m (height 17)"
+  },
+  "rate_argmax_2_280": {
+   "value": 104,
+   "note": ""
+  },
+  "staircase": {
+   "value": [
+    [
+     17,
+     "0.33978"
+    ],
+    [
+     32,
+     "0.25265"
+    ],
+    [
+     64,
+     "0.16222"
+    ],
+    [
+     100,
+     "0.11607"
+    ],
+    [
+     160,
+     "0.079198"
+    ],
+    [
+     201,
+     "0.065703"
+    ]
+   ],
+   "note": "c_m < value for a <= m <= 280 (height 17)"
+  },
+  "S0_320_h17_lower": {
+   "value": "1.0874",
+   "note": "height 17 fails at m = 320: S0 > 1"
+  },
+  "wall": {
+   "value": [
+    {
+     "m": 320,
+     "height": "19",
+     "budget": "1",
+     "c": "0.04694422",
+     "result": "bound holds"
+    },
+    {
+     "m": 320,
+     "height": "35/2",
+     "budget": "8",
+     "c": "0.04450252",
+     "result": "bound holds"
+    },
+    {
+     "m": 320,
+     "height": "513/20",
+     "budget": "1/20",
+     "c": "0.05823734",
+     "result": "bound holds"
+    },
+    {
+     "m": 453,
+     "height": "20",
+     "budget": "1",
+     "c": "0.03570436",
+     "result": "bound holds"
+    },
+    {
+     "m": 320,
+     "height": "17",
+     "budget": "",
+     "c": "",
+     "result": "method stops: S0 >= 1.0874 > 1"
+    },
+    {
+     "m": 453,
+     "height": "17",
+     "budget": "",
+     "c": "",
+     "result": "method stops: S0 >= 3.8651 > 1"
+    },
+    {
+     "m": 453,
+     "height": "35/2",
+     "budget": "",
+     "c": "",
+     "result": "method stops: S0 >= 1.1495 > 1"
+    }
+   ],
+   "note": "ZERO-T1: same engine, same lemma, raised height"
+  },
+  "n_degrees_281_20000": {
+   "value": 19720,
+   "note": ""
+  },
+  "n_units": {
+   "value": 81,
+   "note": ""
+  },
+  "table3": {
+   "value": {
+    "3": "0.4714020563",
+    "4": "0.4622771821",
+    "5": "0.4444678066",
+    "6": "0.4332444921",
+    "7": "0.4174981920",
+    "8": "0.4076416366",
+    "9": "0.3919481507",
+    "10": "0.3817130136",
+    "11": "0.3684529703",
+    "12": "0.3598054583",
+    "13": "0.3470860580",
+    "14": "0.3384837053",
+    "15": "0.3277417512",
+    "16": "0.3204923081"
+   },
+   "note": "height 12, m = 3..16"
+  }
+ },
+ "checks": [
+  {
+   "what": "c_m for m = 1..20000 (data/delta_powers_c.csv)",
+   "printed": "20000 rows, 10 significant digits",
+   "kind": "each printed c_m_upper >= ball upper end; each < printed law lower value for m >= 2",
+   "source": "reproduce/symm/cc/runs/main/final.log, reproduce/symm/cc/runs/main/D_perdegree.json, reproduce/zero/t2/runs/t2/units/T2_table.json"
+  },
+  {
+   "what": "c_1 (Delta)",
+   "printed": "0.4920076683",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=1)"
+  },
+  {
+   "what": "c_2",
+   "printed": "0.4849328456",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=2)"
+  },
+  {
+   "what": "c_12",
+   "printed": "0.3829575024",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=12)"
+  },
+  {
+   "what": "c_16",
+   "printed": "0.3483016841",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=16)"
+  },
+  {
+   "what": "c_280",
+   "printed": "0.04983003060",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/D_perdegree.json (degrees.280)"
+  },
+  {
+   "what": "c_20000",
+   "printed": "0.00136481",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/zero/t2/runs/t2/units/T2_table.json (rows.20000)"
+  },
+  {
+   "what": "max c_m m/log2(m), m = 281..20000",
+   "printed": "1.9142343",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/zero/t2/runs/t2/units/T2_table.json (rate_max)"
+  },
+  {
+   "what": "max c_m m/log2 m on 2..280",
+   "printed": "1.7502",
+   "kind": "upper bound",
+   "source": "reproduce/symm/cc/runs/main/final.log, reproduce/symm/cc/runs/main/D_perdegree.json"
+  },
+  {
+   "what": "max c_m, 17 <= m <= 280",
+   "printed": "0.33978",
+   "kind": "upper bound",
+   "source": "reproduce/symm/cc/runs/main/D_perdegree.json"
+  },
+  {
+   "what": "max c_m, 32 <= m <= 280",
+   "printed": "0.25265",
+   "kind": "upper bound",
+   "source": "reproduce/symm/cc/runs/main/D_perdegree.json"
+  },
+  {
+   "what": "max c_m, 64 <= m <= 280",
+   "printed": "0.16222",
+   "kind": "upper bound",
+   "source": "reproduce/symm/cc/runs/main/D_perdegree.json"
+  },
+  {
+   "what": "max c_m, 100 <= m <= 280",
+   "printed": "0.11607",
+   "kind": "upper bound",
+   "source": "reproduce/symm/cc/runs/main/D_perdegree.json"
+  },
+  {
+   "what": "max c_m, 160 <= m <= 280",
+   "printed": "0.079198",
+   "kind": "upper bound",
+   "source": "reproduce/symm/cc/runs/main/D_perdegree.json"
+  },
+  {
+   "what": "max c_m, 201 <= m <= 280",
+   "printed": "0.065703",
+   "kind": "upper bound",
+   "source": "reproduce/symm/cc/runs/main/D_perdegree.json"
+  },
+  {
+   "what": "S0 at m = 320, height 17 (must exceed 1)",
+   "printed": "1.0874",
+   "kind": "lower value <= ball lower end",
+   "source": "reproduce/symm/cc/runs/main/final.log (B.2)"
+  },
+  {
+   "what": "c_320 at height 19",
+   "printed": "0.04694422",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/zero/cc/runs/t1/verdict_zero_t1.json (Z1)"
+  },
+  {
+   "what": "c_320 at height 35/2",
+   "printed": "0.04450252",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/zero/cc/runs/t1/verdict_zero_t1.json (Z3)"
+  },
+  {
+   "what": "c_320 at height 513/20",
+   "printed": "0.05823734",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/zero/cc/runs/t1/verdict_zero_t1.json (Z4)"
+  },
+  {
+   "what": "c_453 at height 20",
+   "printed": "0.03570436",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/zero/cc/runs/t1/verdict_zero_t1.json (Z2)"
+  },
+  {
+   "what": "S0 at m = 320, height 17",
+   "printed": "1.0874",
+   "kind": "lower value <= ball lower end",
+   "source": "reproduce/zero/cc/runs/t1/verdict_zero_t1.json (N1)"
+  },
+  {
+   "what": "S0 at m = 453, height 17",
+   "printed": "3.8651",
+   "kind": "lower value <= ball lower end",
+   "source": "reproduce/zero/cc/runs/t1/verdict_zero_t1.json (N3)"
+  },
+  {
+   "what": "S0 at m = 453, height 35/2",
+   "printed": "1.1495",
+   "kind": "lower value <= ball lower end",
+   "source": "reproduce/zero/cc/runs/t1/verdict_zero_t1.json (N2)"
+  },
+  {
+   "what": "c_3 at height 12",
+   "printed": "0.4714020563",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (E m=3)"
+  },
+  {
+   "what": "c_4 at height 12",
+   "printed": "0.4622771821",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (E m=4)"
+  },
+  {
+   "what": "c_5 at height 12",
+   "printed": "0.4444678066",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (E m=5)"
+  },
+  {
+   "what": "c_6 at height 12",
+   "printed": "0.4332444921",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (E m=6)"
+  },
+  {
+   "what": "c_7 at height 12",
+   "printed": "0.4174981920",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (E m=7)"
+  },
+  {
+   "what": "c_8 at height 12",
+   "printed": "0.4076416366",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (E m=8)"
+  },
+  {
+   "what": "c_9 at height 12",
+   "printed": "0.3919481507",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (E m=9)"
+  },
+  {
+   "what": "c_10 at height 12",
+   "printed": "0.3817130136",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (E m=10)"
+  },
+  {
+   "what": "c_11 at height 12",
+   "printed": "0.3684529703",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (E m=11)"
+  },
+  {
+   "what": "c_12 at height 12",
+   "printed": "0.3598054583",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (E m=12)"
+  },
+  {
+   "what": "c_13 at height 12",
+   "printed": "0.3470860580",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (E m=13)"
+  },
+  {
+   "what": "c_14 at height 12",
+   "printed": "0.3384837053",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (E m=14)"
+  },
+  {
+   "what": "c_15 at height 12",
+   "printed": "0.3277417512",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (E m=15)"
+  },
+  {
+   "what": "c_16 at height 12",
+   "printed": "0.3204923081",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (E m=16)"
+  },
+  {
+   "what": "P_1",
+   "printed": "0.801392658...",
+   "kind": "truncation shared by the whole ball",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=1)"
+  },
+  {
+   "what": "e_L(1)",
+   "printed": "0.0038443",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=1)"
+  },
+  {
+   "what": "c_1",
+   "printed": "0.4920076683",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=1)"
+  },
+  {
+   "what": "P_2",
+   "printed": "1.31334081...",
+   "kind": "truncation shared by the whole ball",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=2)"
+  },
+  {
+   "what": "e_L(2)",
+   "printed": "0.0060489",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=2)"
+  },
+  {
+   "what": "c_2",
+   "printed": "0.4849328456",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=2)"
+  },
+  {
+   "what": "P_3",
+   "printed": "2.18245806...",
+   "kind": "truncation shared by the whole ball",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=3)"
+  },
+  {
+   "what": "e_L(3)",
+   "printed": "0.0073658",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=3)"
+  },
+  {
+   "what": "c_3",
+   "printed": "0.4735172728",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=3)"
+  },
+  {
+   "what": "P_4",
+   "printed": "2.83461184...",
+   "kind": "truncation shared by the whole ball",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=4)"
+  },
+  {
+   "what": "e_L(4)",
+   "printed": "0.0098728",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=4)"
+  },
+  {
+   "what": "c_4",
+   "printed": "0.4655259913",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=4)"
+  },
+  {
+   "what": "P_5",
+   "printed": "3.92813208...",
+   "kind": "truncation shared by the whole ball",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=5)"
+  },
+  {
+   "what": "e_L(5)",
+   "printed": "0.010873",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=5)"
+  },
+  {
+   "what": "c_5",
+   "printed": "0.4527006508",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=5)"
+  },
+  {
+   "what": "P_6",
+   "printed": "4.78107576...",
+   "kind": "truncation shared by the whole ball",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=6)"
+  },
+  {
+   "what": "e_L(6)",
+   "printed": "0.013149",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=6)"
+  },
+  {
+   "what": "c_6",
+   "printed": "0.4433185006",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=6)"
+  },
+  {
+   "what": "P_7",
+   "printed": "5.94042147...",
+   "kind": "truncation shared by the whole ball",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=7)"
+  },
+  {
+   "what": "e_L(7)",
+   "printed": "0.014423",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=7)"
+  },
+  {
+   "what": "c_7",
+   "printed": "0.4313472122",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=7)"
+  },
+  {
+   "what": "P_8",
+   "printed": "6.84540361...",
+   "kind": "truncation shared by the whole ball",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=8)"
+  },
+  {
+   "what": "e_L(8)",
+   "printed": "0.017090",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=8)"
+  },
+  {
+   "what": "c_8",
+   "printed": "0.4226627931",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=8)"
+  },
+  {
+   "what": "P_9",
+   "printed": "8.16299980...",
+   "kind": "truncation shared by the whole ball",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=9)"
+  },
+  {
+   "what": "e_L(9)",
+   "printed": "0.018036",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=9)"
+  },
+  {
+   "what": "c_9",
+   "printed": "0.4106681596",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=9)"
+  },
+  {
+   "what": "P_10",
+   "printed": "9.21720016...",
+   "kind": "truncation shared by the whole ball",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=10)"
+  },
+  {
+   "what": "e_L(10)",
+   "printed": "0.020446",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=10)"
+  },
+  {
+   "what": "c_10",
+   "printed": "0.4016831865",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=10)"
+  },
+  {
+   "what": "P_11",
+   "printed": "10.5592379...",
+   "kind": "truncation shared by the whole ball",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=11)"
+  },
+  {
+   "what": "e_L(11)",
+   "printed": "0.021719",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=11)"
+  },
+  {
+   "what": "c_11",
+   "printed": "0.3909485757",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=11)"
+  },
+  {
+   "what": "P_12",
+   "printed": "11.6315063...",
+   "kind": "truncation shared by the whole ball",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=12)"
+  },
+  {
+   "what": "e_L(12)",
+   "printed": "0.024567",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=12)"
+  },
+  {
+   "what": "c_12",
+   "printed": "0.3829575024",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=12)"
+  },
+  {
+   "what": "P_13",
+   "printed": "13.1033940...",
+   "kind": "truncation shared by the whole ball",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=13)"
+  },
+  {
+   "what": "e_L(13)",
+   "printed": "0.025478",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=13)"
+  },
+  {
+   "what": "c_13",
+   "printed": "0.3725486082",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=13)"
+  },
+  {
+   "what": "P_14",
+   "printed": "14.3007747...",
+   "kind": "truncation shared by the whole ball",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=14)"
+  },
+  {
+   "what": "e_L(14)",
+   "printed": "0.028033",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=14)"
+  },
+  {
+   "what": "c_14",
+   "printed": "0.3645961051",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=14)"
+  },
+  {
+   "what": "P_15",
+   "printed": "15.7763815...",
+   "kind": "truncation shared by the whole ball",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=15)"
+  },
+  {
+   "what": "e_L(15)",
+   "printed": "0.029313",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=15)"
+  },
+  {
+   "what": "c_15",
+   "printed": "0.3553678685",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=15)"
+  },
+  {
+   "what": "P_16",
+   "printed": "16.9738217...",
+   "kind": "truncation shared by the whole ball",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=16)"
+  },
+  {
+   "what": "e_L(16)",
+   "printed": "0.032350",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=16)"
+  },
+  {
+   "what": "c_16",
+   "printed": "0.3483016841",
+   "kind": "upper bound >= ball upper end",
+   "source": "reproduce/symm/cc/runs/main/final.log (C m=16)"
+  }
+ ]
+}

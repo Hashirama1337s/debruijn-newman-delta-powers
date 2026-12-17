@@ -1,0 +1,14 @@
+# CITED-WORKS: one row per outside work this paper cites. Tab-separated: id <TAB> object <TAB> aliases <TAB> locator.
+# id = arXiv id or DOI; object = what that work did, in plain words, naming the object; aliases = other names, | separated.
+# Seeded by `lab.py cites-seed`, then rewritten by hand. Our own earlier records are the last two rows.
+10.1007/s10240-021-00127-3	Newton-Thorne: every symmetric power of a level-one cusp form is a cuspidal automorphic representation of GL(n)	symmetric power functoriality|Sym^n lifting|Newton Thorne Theorem A	paper.md:65
+2005.05142	Dobner: the de Bruijn-Newman constant is non-negative for the extended Selberg class (Newman's conjecture)	Newman conjecture Selberg class|Lambda >= 0 L-functions	paper.md:91
+1310.3477	Andrade-Chang-Miller: Newman's conjecture for function-field L-functions; Newman constants tend to 0 along primes by Sato-Tate	Newman conjecture function fields|Lambda_D_p|family of Newman constants	paper.md:334
+10.5281/zenodo.23931764	Murphy: explicit de Bruijn-Newman bounds for real primitive Dirichlet characters falling like sqrt(5) log log N / log N in the conductor	conductor aspect de Bruijn-Newman|Lambda_chi|T(l) + b(l)/2	paper.md:334
+2610.26835	Liu: uniform quasi-Riemann hypothesis (zero-free half-plane) for every finite-order Hecke L-function over number fields	quasi-Riemann hypothesis|zero-free half-plane|B_flat	paper.md:336
+2612.00545	Liu: Riemann hypothesis claimed for cyclically induced cuspidal standard L-functions in every rank and Artin factors	cyclic automorphic induction RH|Artin factors RH	paper.md:336
+1801.05914	Rodgers-Tao: the de Bruijn-Newman constant of the Riemann zeta function is non-negative	Newman conjecture proof|Lambda >= 0 zeta	paper.md:402
+1904.12438	Polymath15: effective heat-flow approximation of Riemann xi and the bound Lambda <= 0.22	Polymath de Bruijn-Newman|Lambda <= 0.22	paper.md:403
+2610.27343	Freire et al.: upper bounds on de Bruijn-Newman constants for Dirichlet L-functions with real primitive characters	Dirichlet de Bruijn-Newman upper bound	paper.md:404
+10.5281/zenodo.25314965	Our earlier release: uniform de Bruijn-Newman bound 0.4921 for every holomorphic newform (the published chain [P])	every newform heat dial|Lambda_f <= 0.4921	paper.md:95
+10.5281/zenodo.24318337	Our earlier release: de Bruijn-Newman bound 0.449938 for eta(z)eta(23z) and the cubic field of discriminant -23	degree two heat dial|eta(z)eta(23z)	paper.md:339

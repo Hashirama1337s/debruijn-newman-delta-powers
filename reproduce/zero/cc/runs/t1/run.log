@@ -1,0 +1,25 @@
+07:24:09 PIN GATE ok (12 files)
+07:24:09 BEGIN BAR-ZERO-T1 dry=0 plant=none
+07:24:09 START C0 py -3.11 <MEMCAP> 4 py -3.11 <LAB>/symm/cc/symm_engine.py --m 280 --eta0 17 --bud 20 --T 0.04984 --label ZERO_T1_C0 --out <LAB>/zero/cc/runs/t1/C0.json
+07:24:33 END C0 rc=0
+07:24:33 START N1 py -3.11 <MEMCAP> 4 py -3.11 <LAB>/symm/cc/symm_engine.py --m 320 --eta0 17 --label ZERO_T1_N1 --out <LAB>/zero/cc/runs/t1/N1.json
+07:24:57 END N1 rc=0
+    EARLY CONTROL LOOK (informational): C0       PASS  m=280 eta0=17 Bud=20: e_L=[9.8415841 +/- 1.80e-8] S0max=[0.89400031 +/- 3.68e-10] UP(cval)=[0.0498300305956 +/- 3.82e-14] < 0.04984
+    EARLY CONTROL LOOK (informational): N1       PASS  certified fail: cell 383 LO(S0)=[1.0874574 +/- 4.68e-8]
+07:24:58 START Z1 py -3.11 <MEMCAP> 4 py -3.11 <LAB>/symm/cc/symm_engine.py --m 320 --eta0 19 --bud 1 --T 0.04695 --label ZERO_T1_Z1 --out <LAB>/zero/cc/runs/t1/Z1.json
+07:25:22 END Z1 rc=0
+07:25:22 START Z2 py -3.11 <MEMCAP> 4 py -3.11 <LAB>/symm/cc/symm_engine.py --m 453 --eta0 20 --bud 1 --T 0.03571 --label ZERO_T1_Z2 --out <LAB>/zero/cc/runs/t1/Z2.json
+07:25:47 END Z2 rc=0
+07:25:47 START Z3 py -3.11 <MEMCAP> 4 py -3.11 <LAB>/symm/cc/symm_engine.py --m 320 --eta0 35/2 --bud 8 --T 0.04451 --label ZERO_T1_Z3 --out <LAB>/zero/cc/runs/t1/Z3.json
+07:26:11 END Z3 rc=0
+07:26:11 START Z4 py -3.11 <MEMCAP> 4 py -3.11 <LAB>/symm/cc/symm_engine.py --m 320 --eta0 513/20 --bud 1/20 --T 0.05824 --label ZERO_T1_Z4 --out <LAB>/zero/cc/runs/t1/Z4.json
+07:26:35 END Z4 rc=0
+07:26:35 START N2 py -3.11 <MEMCAP> 4 py -3.11 <LAB>/symm/cc/symm_engine.py --m 453 --eta0 35/2 --label ZERO_T1_N2 --out <LAB>/zero/cc/runs/t1/N2.json
+07:27:01 END N2 rc=0
+07:27:01 START N3 py -3.11 <MEMCAP> 4 py -3.11 <LAB>/symm/cc/symm_engine.py --m 453 --eta0 17 --label ZERO_T1_N3 --out <LAB>/zero/cc/runs/t1/N3.json
+07:27:26 END N3 rc=0
+07:27:26 START N4 py -3.11 <MEMCAP> 4 py -3.11 <LAB>/zero/cc/n4_plant_t1.py --label ZERO_T1_N4 --out <LAB>/zero/cc/runs/t1/N4.json
+07:27:50 END N4 rc=0
+07:27:50 START verdict
+07:27:50 END verdict rc=0
+07:27:50 FINISHED BAR-ZERO-T1 dry=0

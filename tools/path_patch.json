@@ -1,0 +1,114 @@
+{
+ "note": "Reversible lab-path substitution; see PATCHES.md. Original strings are hex-encoded (encoded, not hidden); they are lab folder names only.",
+ "table": [
+  {
+   "id": "R1",
+   "original_hex": "443a2f5f4c4956452f504f434b45544c41422f6c61622f746f6f6c732f6d656d6361702e7079",
+   "placeholder": "<MEMCAP>",
+   "what": "the lab's memory-cap launcher (a wrapper that runs Python under a memory limit)"
+  },
+  {
+   "id": "R2",
+   "original_hex": "443a2f5f4c4956452f454344424e",
+   "placeholder": "<LAB>",
+   "what": "lab folder of this lane (the parent of symm/ and zero/; reproduce/ mirrors it)"
+  },
+  {
+   "id": "R3",
+   "original_hex": "2f642f5f4c4956452f454344424e",
+   "placeholder": "<LAB-POSIX>",
+   "what": "the same lab folder, as written by the POSIX shell"
+  },
+  {
+   "id": "R4",
+   "original_hex": "73637261746368706164",
+   "placeholder": "<SCRATCH>",
+   "what": "the word naming the seats' temporary working folders (not shipped)"
+  }
+ ],
+ "files": {
+  "reproduce/symm/cc/symm_controls.py": {
+   "original_sha256": "3c8f600719a52ed54a9447fa3a575135e7cfcbb5c97af15ae7889148a1bbac73",
+   "patched_sha256": "20f56330f5f64ff1249acea380c5f27a6ff2932fc1a9202f99102122fc50bbd0",
+   "entries": {
+    "R1": 1
+   }
+  },
+  "reproduce/symm/cc/run_symm.sh": {
+   "original_sha256": "5d88e7c39be3c2ac38bac421e11d3e3bcac12b93079c9925bcdaf8717a2b1d73",
+   "patched_sha256": "274a2fc20054cf8dc2e084ed1849afa33e51fa80876895e88f3a7bdd9ced13b8",
+   "entries": {
+    "R1": 1
+   }
+  },
+  "reproduce/symm/cc/runs/main/final.log": {
+   "original_sha256": "cb7aa6c54a362ba3e0816ec85956710f66d42fe7605a9d7d05ee99b4093f69f4",
+   "patched_sha256": "2325363e6be16273fb7ed31c6b99bc9a08fdc1f0d1ec533ccf616d9a59d8b946",
+   "entries": {
+    "R1": 4,
+    "R3": 4
+   }
+  },
+  "reproduce/zero/cc/BAR-ZERO-T1.md": {
+   "original_sha256": "a31966a682d9267ad3a88f21a41ce373b1077995c9e024962bbe24fa94254a1c",
+   "patched_sha256": "8f260a661c10addcac6c6bfb9173d520d465dab90d6753742c8c5252d2eb4e4a",
+   "entries": {
+    "R1": 1,
+    "R4": 2
+   }
+  },
+  "reproduce/zero/cc/run_zero_t1.sh": {
+   "original_sha256": "d0ed2aa100bc83ade3a3744a26ed7de1f91430103e7a17af04f35a2123101f3e",
+   "patched_sha256": "08a4643e9f854074a4e5e861a142d74c50ee606144a4edc37b3daf6468155dd8",
+   "entries": {
+    "R1": 1,
+    "R2": 3
+   }
+  },
+  "reproduce/zero/cc/n4_plant_t1.py": {
+   "original_sha256": "3a3b37f2b50b2e8db273ec5d4c3d8681869c3f23cf0e29286e19c754e667b002",
+   "patched_sha256": "9731c1b425200229f50e695dfe69c63d937f529cb3b186b1ac311a8a61fae5cb",
+   "entries": {
+    "R2": 1
+   }
+  },
+  "reproduce/zero/cc/runs/t1/verdict.out": {
+   "original_sha256": "ca4a7f1b1bc64ea11b04354bf15fb3a05c2ecc8b67640b3febe31c4392c7cdef",
+   "patched_sha256": "665e48713186eda3a1169bf736eb984699d15d785b82173dac90de085047c066",
+   "entries": {
+    "R2": 1
+   }
+  },
+  "reproduce/zero/cc/runs/t1/run.log": {
+   "original_sha256": "9cd42da494ed93a2e138c90762b18c1d3d409ece8abf37a9b654dd6a64f316bc",
+   "patched_sha256": "e66a12cd7d5802f590db772d638636de45fbab8d26f6dd28a60d49e7e05904d4",
+   "entries": {
+    "R1": 9,
+    "R2": 18
+   }
+  },
+  "reproduce/zero/t2/run_zero_t2.sh": {
+   "original_sha256": "6714850817fe577121a0d012c12655b4150e41b3ae988a3039a219956eb7d7e4",
+   "patched_sha256": "d3d6af35e3c02258e39d7cb97410e3e40b0ad9b219002c8d6ae3da9c46fe324d",
+   "entries": {
+    "R1": 1,
+    "R2": 3
+   }
+  },
+  "reproduce/zero/t2/runs/t2/verdict.out": {
+   "original_sha256": "d3cfa40bf65b13d5dc19e9c7d1c7af1b15e1588c0fb86f9b7a65f4f4713b236d",
+   "patched_sha256": "f05db73b85dd5b09206433b12ea28c87bd1ea1967356dd0e10bf38aeaca55df2",
+   "entries": {
+    "R2": 1
+   }
+  },
+  "reproduce/zero/t2/runs/t2/run.log": {
+   "original_sha256": "8cb8be56889b217219dbd5b868820d389a5d7adc23a84bf887302a1eb0ed0df3",
+   "patched_sha256": "39e906f8ac6148eab46b0a9bef67c3c0b37d0971162f2c03d3878036307660c6",
+   "entries": {
+    "R1": 13,
+    "R2": 26
+   }
+  }
+ }
+}

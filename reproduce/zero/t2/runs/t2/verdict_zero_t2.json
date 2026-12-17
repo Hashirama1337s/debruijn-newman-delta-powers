@@ -1,0 +1,57 @@
+{
+ "overall": "HOLD",
+ "items": {
+  "Z1R": {
+   "status": "PASS",
+   "detail": "EXACT replay of sealed T1 Z1.json (every ball, every cell); status_ok True"
+  },
+  "C0R": {
+   "status": "PASS",
+   "detail": "EXACT replay of sealed T1 C0.json (every ball, every cell); status_ok True"
+  },
+  "N1": {
+   "status": "PASS",
+   "detail": "certified fail: cell 383 LO(S0)=[1.0874574 +/- 4.68e-8]"
+  },
+  "NCUT": {
+   "status": "PASS",
+   "detail": "certified fail: cell 0 LO(S0)=[115156.73 +/- 3.16e-3], cell 383 LO(S0)=[1.9940024e+11 +/- 1.49e+2]"
+  },
+  "GRD": {
+   "status": "PASS",
+   "detail": "guard refused h/2 >= R: REFUSED by domain guard: h/2 = 61/2 >= R = 30; pEh domain [61/2, 30] width <= 0"
+  },
+  "ENV": {
+   "status": "PASS",
+   "detail": "81 envelopes: every flag true, inputs = layout, plants {}"
+  },
+  "N4": {
+   "status": "PASS",
+   "detail": "planted UP(S0max)=[0.00106515 +/- 2.77e-9] < 0.02 <= honest LO(S0max)=[0.764861 +/- 4.03e-7] (b08:0mod4)"
+  },
+  "OFFEND": {
+   "status": "PASS",
+   "detail": "off-end runs inside their envelopes, every cell and block S: b04:odd m=451 vs m_K=511: max UP(off)-UP(env) = [-1.152e-8 +/- 1.30e-12] (EG 0); b14:odd m=2435 vs m_K=2895: max UP(off)-UP(env) = [-5.114e-9 +/- 1.77e-13] (EG 0); b26:odd m=19483 vs m_K=19999: max UP(off)-UP(env) = [-3.959e-10 +/- 4.77e-14] (EG 0)"
+  },
+  "PTS": {
+   "status": "PASS",
+   "detail": "19720 degrees 281..20000: every row certified, c_m < T(m) = 2 log2(m)/m; smallest T/c = [1.04480 +/- 4.20e-6] at m=19483"
+  },
+  "COV": {
+   "status": "PASS",
+   "detail": "every m in [281, 20000] in exactly one unit (81 units, the verdict's own layout)"
+  },
+  "RATE": {
+   "status": "PASS",
+   "detail": "max_m UP(c_m) m/log2(m) = [1.9142343 +/- 2.52e-8] at m=19483 <= C_RATE=1.92"
+  },
+  "KLAW": {
+   "status": "PASS",
+   "detail": "CONSISTENCY CHECK (K-law far in m; leading term 2^-K by construction): all 81 envelopes within +/- 0.04 of f(K)"
+  },
+  "NULL": {
+   "status": "PASS",
+   "detail": "theory-free power law (alpha=[0.7874 +/- 2.82e-5] through T1 Z1, Z2) predicts c_20000 = [0.00180907 +/- 6.87e-10]; certified c_20000 = [0.00136481 +/- 3.73e-9]: below 0.95 x null: REFUTED. Given PTS, this gap is a closed-form consequence of the staircase (c ~ eta0/m), not separate evidence."
+  }
+ }
+}

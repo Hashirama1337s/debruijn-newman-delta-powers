@@ -1,0 +1,70 @@
+{
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "title": "Heat-dial bounds for the symmetric powers of Ramanujan's Delta: Lambda(Sym^m Delta) < 2 log2(m)/m for 2 <= m <= 20000",
+  "creators": [
+    {
+      "name": "Moki & Julio"
+    }
+  ],
+  "description": "<h3>In plain words</h3><p><strong>The question.</strong> An L-function's zeros are like the notes an object plays, and the Riemann hypothesis says they all lie on one line. In 1950 de Bruijn put such functions on a dial that warms them, in the sense of the heat equation, and proved that setting 1/2 puts every note on the line for the Riemann zeta function; his strip theorem gives the same 1/2 for every function here. Ramanujan's Delta function gives a whole ladder of L-functions, its symmetric powers, one for each m, of degree m + 1. How far below 1/2 can the dial go as the ladder climbs?</p><p><strong>The analogy.</strong> Picture a microphone above a choir. Each rung adds singers, so the chorus that pulls the notes to the line gets louder, but each singer also brings chatter: the coefficients we do not know, of which we use only a worst-case size. At a fixed height the chatter finally drowns the chorus. Raise the microphone one step each time the choir doubles, and the chatter stays level while the chorus keeps growing.</p><p><strong>The surprise.</strong> Our previous release guessed that at some degree the noise should win. At fixed height 17 it does: the method works to m = 280 and is certified to fail at m = 320. But the wall was the height, not the functions: with the height rising, the same method (one lemma amendment: the cut point may move) works at every m up to 20000, and the bound falls overall roughly like height over degree.</p><p><strong>Where we are.</strong> Proved for every m from 1 to 20000: Lambda &lt;= 0.49201 for Delta (published in our earlier release; reproduced here) and Lambda &lt; 2 log2(m)/m for every m from 2 on, below 0.0014 at m = 20000. Three computations, each under a pass/fail bar sealed before it ran, all held; an independent second implementation agrees on the first, and a float recomputation of the rate run at two degrees agrees within 0.1%; internal hostile referee rounds found no step that fails (two kernel steps mis-justified as drafted are repaired in the text). Not claimed: anything past m = 20000, that the dial tends to 0, anything about the Riemann hypothesis. Not yet reviewed by a human expert.</p><p><strong>Why it matters.</strong> The dial turns a yes-or-no question into a measurement. Here it is measured along a whole ladder of growing degree, and it falls the way a simple picture predicts; it also corrects a public guess of ours.</p><p><strong>Magic trick.</strong> We never see a zero of any of these 20,000 functions and never use a coefficient beyond its worst-case size, yet we promise how soon each one's zeros fall into line, and the promise sharpens as the functions grow.</p><p>Pictures (the dial along the ladder, the rate, and the scorecard) are on the GitHub page: <a href=\"https://github.com/Hashirama1337s/debruijn-newman-delta-powers\">github.com/Hashirama1337s/debruijn-newman-delta-powers</a>.</p><h3>For specialists</h3><p><strong>Result.</strong> For L(s, Sym^m Delta) (degree m + 1, conductor 1, Gamma factor prod Gamma_C(s + 11j/2) times Gamma_R(s + nu) for even m) and H_0(z) = Lambda(1/2 + iz/2): 0 &lt;= Lambda(Sym^m Delta) &lt;= c_m = log(1 + 2 G0)/(4 G0), G0 = (P_m(eta0) - B)/(2 eta0) - 2/(eta0^2 - 1), for every 1 &lt;= m &lt;= 20000. Height eta0 = 17 for m &lt;= 280 (c_1 &lt;= 0.49201, strictly decreasing for m &lt;= 16, c_280 &lt;= 0.04983003060); for 281 &lt;= m &lt;= 20000 the height rises (sigma1 the least quarter-step &gt;= log2(m+1) + 1) with budget 6. c_m &lt; 2 log2(m)/m for every 2 &lt;= m &lt;= 20000; max c_m m/log2 m = 1.9142343 at m = 19483; c_20000 &lt;= 0.00136481.</p><p><strong>Method.</strong> The published degree-free contraction chain (our 10.5281/zenodo.25314965) with a complex-saddle far-field lemma, certified error constants e_G, e_D, e_R by ball arithmetic over 384 cells per run, and a lemma amendment letting the cut point move with m. Inputs: Deligne (cited); Newton-Thorne Theorem A, Cogdell-Michel, Gelbart-Shahidi and Cogdell's lecture notes Theorem 9.1 (opened); Godement-Jacquet (cited).</p><p><strong>Known and new.</strong> At our dated search floor (arXiv, Zenodo, INSPIRE, Crossref and citation trails, to 2026-12-17) no de Bruijn-Newman bound below 1/2 is published for any Sym^m Delta with m &gt;= 2. So, at that floor, these are the first de Bruijn-Newman bounds below 1/2 for symmetric power L-functions Sym^m with m &gt;= 2, the first below 1/2 for a cuspidal L-function of degree 3 or more that is neither automorphically induced nor of Artin type (Sym^m Delta has infinite Galois image), and the first explicit upper bounds for a family of such L-functions that fall as the degree grows (certified c_m &lt; 2 log2(m)/m for every 2 &lt;= m &lt;= 20000; the limit for all m is not claimed). Decay in other directions is already published: in degree 1, Murphy (Zenodo, doi:10.5281/zenodo.23931764, v2.1.0) bounds the constant of every real primitive Dirichlet character of conductor N &gt;= 10^8 by an explicit T(l) + b(l)/2 with l = log(N/pi), behaving like sqrt(5) log log N / log N (a decay in the conductor aspect, stated there as not kernel-checked and unrefereed); in function fields, Andrade, Chang and Miller (arXiv:1310.3477) show the Newman constant of the reduction of a cubic mod p equals log(|a_p|/(2 sqrt p)), so by Sato-Tate it tends to 0 along a sequence of primes, with constants &lt;= 0 and fixed degree. Ours is the degree aspect at fixed level. Unrefereed 2026 preprints of B. Liu would, with de Bruijn's strip theorem, give bounds for automorphically induced or Artin-type forms only; Sym^m Delta is of neither type.</p><p><strong>Checks.</strong> Three sealed bars (degree by degree to m = 280; the wall test at m = 320 and 453; the rate run over 19720 degrees), all HOLD, with replays, must-fail controls and planted errors that were caught; one independent second implementation of the first run (not blind, exposure disclosed); for the rate run, an independent float recomputation from the lemma and the amendment alone matched S0max and e_D within 0.1% (gate 1%) and P_m, p1 to 30 digits at m = 1023 and 19999 (not rigorous and not blind: it saw the p1 values and the c-range printed in the amendment); internal hostile referee rounds on the lemma, its amendment, the published chain at degree m + 1 and the kernel facts. No step kernel-checked in a proof assistant. Not yet reviewed by a human expert; the method is stated in the paper (Methods and review status).</p><p><strong>Open doors.</strong> Decide whether the dial of Sym^m Delta tends to 0, past the method's next walls near m = 85000 and m = 10^7. Locate exactly where a fixed height stops the method. Carry the ladder to every level-one eigenform, then to elliptic curves. Bound Rankin-Selberg products of two rungs by the rungs themselves.</p><p><strong>Reproduce.</strong> python tools/check_pins.py checks every pin; python tools/build_data.py --check rebuilds the per-degree data and every table from the result files; python figures/make_figures.py redraws the figures.</p>",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "version": "1.0",
+  "language": "eng",
+  "keywords": [
+    "de Bruijn-Newman constant",
+    "heat flow",
+    "symmetric power L-functions",
+    "Ramanujan Delta function",
+    "automorphic L-functions",
+    "zeros of L-functions",
+    "Riemann hypothesis",
+    "certified computation",
+    "interval arithmetic",
+    "pre-registered tests"
+  ],
+  "related_identifiers": [
+    {
+      "relation": "isSupplementTo",
+      "identifier": "https://github.com/Hashirama1337s/debruijn-newman-delta-powers/tree/v1.0",
+      "resource_type": "software",
+      "scheme": "url"
+    },
+    {
+      "relation": "isContinuationOf",
+      "identifier": "10.5281/zenodo.25314965",
+      "scheme": "doi"
+    },
+    {
+      "relation": "references",
+      "identifier": "10.5281/zenodo.24668062",
+      "scheme": "doi"
+    },
+    {
+      "relation": "references",
+      "identifier": "10.5281/zenodo.24318337",
+      "scheme": "doi"
+    },
+    {
+      "relation": "references",
+      "identifier": "10.1007/s10240-021-00127-3",
+      "scheme": "doi"
+    },
+    {
+      "relation": "references",
+      "identifier": "arXiv:2005.05142",
+      "scheme": "arxiv"
+    },
+    {
+      "relation": "references",
+      "identifier": "arXiv:1310.3477",
+      "scheme": "arxiv"
+    },
+    {
+      "relation": "references",
+      "identifier": "10.5281/zenodo.23931764",
+      "scheme": "doi"
+    }
+  ]
+}

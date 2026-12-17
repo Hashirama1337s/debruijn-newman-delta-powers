@@ -1,0 +1,29 @@
+08:35:41 PIN GATE ok (5 files)
+08:35:41 BEGIN BAR-ZERO-T2 dry=0 mmax=20000
+08:35:41 START Z1R py -3.11 <MEMCAP> 6 py -3.11 -B <LAB>/zero/t2/zero_engine.py --m 320 --eta0 19 --bud 1 --T 0.04695 --label ZERO_T2_Z1R --out <LAB>/zero/t2/runs/t2/controls/Z1R.json
+08:35:41 START OFF451 py -3.11 <MEMCAP> 6 py -3.11 -B <LAB>/zero/t2/zero_engine.py --m 451 --eta0 19 --xc 6 --label ZERO_T2_OFF_b04odd --out <LAB>/zero/t2/runs/t2/controls/OFF_b04_odd_m00451.json
+08:36:06 END Z1R rc=0
+08:36:06 START C0R py -3.11 <MEMCAP> 6 py -3.11 -B <LAB>/zero/t2/zero_engine.py --m 280 --eta0 17 --bud 20 --T 0.04984 --label ZERO_T2_C0R --out <LAB>/zero/t2/runs/t2/controls/C0R.json
+08:36:07 END OFF451 rc=0
+08:36:07 START OFF2435 py -3.11 <MEMCAP> 6 py -3.11 -B <LAB>/zero/t2/zero_engine.py --m 2435 --eta0 24 --xc 9 --label ZERO_T2_OFF_b14odd --out <LAB>/zero/t2/runs/t2/controls/OFF_b14_odd_m02435.json
+08:36:30 END C0R rc=0
+08:36:30 START N1 py -3.11 <MEMCAP> 6 py -3.11 -B <LAB>/zero/t2/zero_engine.py --m 320 --eta0 17 --label ZERO_T2_N1 --out <LAB>/zero/t2/runs/t2/controls/N1.json
+08:36:53 END OFF2435 rc=0
+08:36:53 START OFF19483 py -3.11 <MEMCAP> 6 py -3.11 -B <LAB>/zero/t2/zero_engine.py --m 19483 --eta0 30 --xc 12 --label ZERO_T2_OFF_b26odd --out <LAB>/zero/t2/runs/t2/controls/OFF_b26_odd_m19483.json
+08:36:55 END N1 rc=0
+08:36:55 START GRD py -3.11 <MEMCAP> 6 py -3.11 -B <LAB>/zero/t2/zero_engine.py --m 2 --eta0 120 --label ZERO_T2_GRD --out <LAB>/zero/t2/runs/t2/controls/GRD.json
+08:36:55 END GRD rc=0
+08:36:55 START NCUT py -3.11 <MEMCAP> 6 py -3.11 -B <LAB>/zero/t2/zero_engine.py --m 1020 --eta0 21 --xc 4 --label ZERO_T2_NCUT --out <LAB>/zero/t2/runs/t2/controls/NCUT.json
+08:37:27 END NCUT rc=0
+08:37:27 START N4 py -3.11 <MEMCAP> 6 py -3.11 -B <LAB>/zero/t2/zero_tables.py --what UNITS --outdir <LAB>/zero/t2/runs/t2/n4 --mmax 20000 --units b08:0mod4 --plant dd2
+08:37:58 END N4 rc=0
+08:37:58 START SHARD0 py -3.11 <MEMCAP> 6 py -3.11 -B <LAB>/zero/t2/zero_tables.py --what UNITS --outdir <LAB>/zero/t2/runs/t2/units --mmax 20000 --shard 0/2
+08:40:08 END OFF19483 rc=0
+08:40:08 START SHARD1 py -3.11 <MEMCAP> 6 py -3.11 -B <LAB>/zero/t2/zero_tables.py --what UNITS --outdir <LAB>/zero/t2/runs/t2/units --mmax 20000 --shard 1/2
+09:28:51 END SHARD0 rc=0
+09:30:24 END SHARD1 rc=0
+09:30:24 START TABLE py -3.11 <MEMCAP> 6 py -3.11 -B <LAB>/zero/t2/zero_tables.py --what TABLE --outdir <LAB>/zero/t2/runs/t2/units --mmax 20000
+09:30:25 END TABLE rc=0
+09:30:25 START VERDICT py -3.11 <MEMCAP> 6 py -3.11 -B <LAB>/zero/t2/verdict_zero_t2.py --rundir <LAB>/zero/t2/runs/t2
+09:30:28 END VERDICT rc=0
+09:30:29 FINISHED BAR-ZERO-T2 dry=0

@@ -1,0 +1,326 @@
+{
+ "instrument_sha256": "07720b67f8e2a47a808ec24e5eb46e8f56371c7e3b75c48f5ec297ae30bbd3fd",
+ "allow_dev": false,
+ "sha_mismatch": [],
+ "items": {
+  "A.0": {
+   "status": "PASS",
+   "detail": "m=1..8 within 5e-3 of eps_m at NT=1600; N1-N4 fail the symmetry"
+  },
+  "A.1": {
+   "status": "PASS",
+   "detail": "UP(c(12,1))=[0.492007668233 +/- 3.98e-14] band=True sealed checks=True"
+  },
+  "A.2a": {
+   "status": "PASS",
+   "detail": "P=[0.801392658940 +/- 3.60e-13] e_L=[0.00380732 +/- 2.40e-9] UP(cval)=[0.492007668233 +/- 3.98e-14] "
+  },
+  "A.2b": {
+   "status": "PASS",
+   "detail": "e_G=[0.00068507938 +/- 1.37e-12] e_D=[0.0031222430 +/- 1.29e-11] e_R=[1.145e-24 +/- 3.97e-28] (<= 0.0034368, 0.0032346, 1e-20) "
+  },
+  "A.3": {
+   "status": "PASS",
+   "detail": "route A m=1: e_G=[0.001333028285326566138853855446035173606990 +/- 3.97e-43] e_D=[0.003139117973856712239476035111177672797823 +/- 3.50e-43] UP(cval)=[0.492007668233 +/- 3.98e-14]"
+  },
+  "A.4": {
+   "status": "PASS",
+   "detail": "m=1..16 |P-Pref|<=1e-16"
+  },
+  "A.5": {
+   "status": "PASS",
+   "detail": "(a) max EG^U/EG^Q=[1.05276 +/- 4.40e-6] ED=[1.00098 +/- 2.40e-6] (b) 288 rows, max near=[1.05334 +/- 6.39e-7] far(counted)=[2.08652 +/- 4.37e-7]; 64 far rows VACUOUS (LO(Q)<=0): 14/0/EPS[c,t0] j=0, 14/0/EPS/2[c,t0] j=0, 14/0/EPS[c,t0] j=1, 14/0/EPS/2[c,t0] j=1, 14/0/JH j=0, 14/0/JH j=1, 14/0/F0[c,t0], 14/0/Fw[c,t0], 14/192/EPS[c,t0] j=0, 14/192/EPS/2[c,t0] j=0, 14/192/EPS[c,t0] j=1, 14/192/EPS/2[c,t0] j=1, 14/192/JH j=0, 14/192/JH j=1, 14/192/F0[c,t0], 14/192/Fw[c,t0], 15/0/EPS[c,t0] j=0, 15/0/EPS/2[c,t0] j=0, 15/0/EPS[c,t0] j=1, 15/0/EPS/2[c,t0] j=1, 15/0/JH j=0, 15/0/JH j=1, 15/0/F0[c,t0], 15/0/Fw[c,t0], 15/192/EPS[c,t0] j=0, 15/192/EPS/2[c,t0] j=0, 15/192/EPS[c,t0] j=1, 15/192/EPS/2[c,t0] j=1, 15/192/JH j=0, 15/192/JH j=1, 15/192/F0[c,t0], 15/192/Fw[c,t0], 16/0/EPS[c,t0] j=0, 16/0/EPS/2[c,t0] j=0, 16/0/EPS[c,t0] j=1, 16/0/EPS/2[c,t0] j=1, 16/0/JH j=0, 16/0/JH j=1, 16/0/F0[c,t0], 16/0/Fw[c,t0], 16/192/EPS[c,t0] j=0, 16/192/EPS/2[c,t0] j=0, 16/192/EPS[c,t0] j=1, 16/192/EPS/2[c,t0] j=1, 16/192/JH j=0, 16/192/JH j=1, 16/192/F0[c,t0], 16/192/Fw[c,t0], 33/0/EPS[c,t0] j=0, 33/0/EPS/2[c,t0] j=0, 33/0/EPS[c,t0] j=1, 33/0/EPS/2[c,t0] j=1, 33/0/JH j=0, 33/0/JH j=1, 33/0/F0[c,t0], 33/0/Fw[c,t0], 33/192/EPS[c,t0] j=0, 33/192/EPS/2[c,t0] j=0, 33/192/EPS[c,t0] j=1, 33/192/EPS/2[c,t0] j=1, 33/192/JH j=0, 33/192/JH j=1, 33/192/F0[c,t0], 33/192/Fw[c,t0] "
+  },
+  "A.6": {
+   "status": "PASS",
+   "detail": "min LO Re psi'(3/4+it)=[6.54461991847e-5 +/- 3.50e-17]; null at 1/4: 3820 cells UP<0"
+  },
+  "B.1": {
+   "status": "PASS",
+   "detail": "m=10 cell 383 Glow-e0=[-0.00044247 +/- 1.08e-9]; m=9 cell 383 Glow-e0=[6.3006e-6 +/- 5.21e-12] S0=[6.8705 +/- 3.33e-5]; m=7 e_L=[0.62936 +/- 2.88e-6]"
+  },
+  "B.2": {
+   "status": "PASS",
+   "detail": "m=320 K=True cell 383 S0=[1.08746 +/- 2.56e-6]"
+  },
+  "B.3": {
+   "status": "PASS",
+   "detail": "(a) K1 pass=False (b) G0=[-0.059111958 +/- 2.17e-10]"
+  },
+  "B.4": {
+   "status": "PASS",
+   "detail": "planted P=[1.2547174 +/- 4.61e-8] outside [1.31334081, 1.31334082]"
+  },
+  "B.5": {
+   "status": "PASS",
+   "detail": "planted e_D=[0.00329385 +/- 4.95e-9]; correct e_D=[0.0225371 +/- 3.50e-8]"
+  },
+  "B.6": {
+   "status": "PASS",
+   "detail": "theta_12=[10.2101761242 +/- 3.32e-11] Th(383)=[10.234743 +/- 1.86e-7] planted Th=[0.024566691 +/- 1.93e-10]"
+  },
+  "B.7": {
+   "status": "PASS",
+   "detail": "planted S0(383)=[0.604256 +/- 1.38e-7]; correct S0max=[0.152123 +/- 1.51e-7]"
+  },
+  "F": {
+   "status": "PASS",
+   "detail": "F.1-F.5"
+  },
+  "C m=1": {
+   "status": "PASS",
+   "detail": "P=[0.8013926589 +/- 3.97e-11] e_L=[0.00384425 +/- 9.05e-10] (Bud 0.01) cval=[0.4920076682 +/- 3.31e-11] (T 0.49201)"
+  },
+  "C m=2": {
+   "status": "PASS",
+   "detail": "P=[1.313340817 +/- 1.25e-10] e_L=[0.00604885 +/- 2.86e-9] (Bud 0.01) cval=[0.4849328455 +/- 4.72e-11] (T 0.48494)"
+  },
+  "C m=3": {
+   "status": "PASS",
+   "detail": "P=[2.182458065 +/- 4.15e-10] e_L=[0.00736578 +/- 1.37e-9] (Bud 0.01) cval=[0.4735172727 +/- 4.76e-11] (T 0.47352)"
+  },
+  "C m=4": {
+   "status": "PASS",
+   "detail": "P=[2.834611846 +/- 3.03e-10] e_L=[0.00987278 +/- 5.75e-10] (Bud 0.02) cval=[0.4655259912 +/- 3.02e-11] (T 0.46553)"
+  },
+  "C m=5": {
+   "status": "PASS",
+   "detail": "P=[3.928132083 +/- 3.28e-10] e_L=[0.0108723 +/- 1.79e-8] (Bud 0.02) cval=[0.4527006507 +/- 1.56e-11] (T 0.45271)"
+  },
+  "C m=6": {
+   "status": "PASS",
+   "detail": "P=[4.781075768 +/- 2.62e-10] e_L=[0.0131485 +/- 3.04e-8] (Bud 0.02) cval=[0.4433185005 +/- 6.32e-12] (T 0.44332)"
+  },
+  "C m=7": {
+   "status": "PASS",
+   "detail": "P=[5.940421479 +/- 3.65e-10] e_L=[0.0144226 +/- 3.37e-8] (Bud 0.02) cval=[0.4313472121 +/- 2.11e-11] (T 0.43135)"
+  },
+  "C m=8": {
+   "status": "PASS",
+   "detail": "P=[6.845403617 +/- 3.89e-10] e_L=[0.0170894 +/- 1.77e-8] (Bud 0.03) cval=[0.4226627930 +/- 4.25e-11] (T 0.42267)"
+  },
+  "C m=9": {
+   "status": "PASS",
+   "detail": "P=[8.162999809 +/- 9.48e-11] e_L=[0.0180354 +/- 1.34e-8] (Bud 0.03) cval=[0.4106681595 +/- 3.15e-11] (T 0.41067)"
+  },
+  "C m=10": {
+   "status": "PASS",
+   "detail": "P=[9.217200160 +/- 4.31e-11] e_L=[0.0204457 +/- 2.90e-8] (Bud 0.03) cval=[0.4016831864 +/- 4.83e-12] (T 0.40169)"
+  },
+  "C m=11": {
+   "status": "PASS",
+   "detail": "P=[10.55923800 +/- 1.57e-9] e_L=[0.0217188 +/- 4.56e-8] (Bud 0.03) cval=[0.3909485756 +/- 4.77e-11] (T 0.39095)"
+  },
+  "C m=12": {
+   "status": "PASS",
+   "detail": "P=[11.63150635 +/- 4.92e-9] e_L=[0.0245667 +/- 9.20e-9] (Bud 0.04) cval=[0.3829575023 +/- 4.43e-11] (T 0.38296)"
+  },
+  "C m=13": {
+   "status": "PASS",
+   "detail": "P=[13.10339408 +/- 3.07e-9] e_L=[0.0254770 +/- 3.94e-8] (Bud 0.04) cval=[0.3725486081 +/- 3.48e-11] (T 0.37255)"
+  },
+  "C m=14": {
+   "status": "PASS",
+   "detail": "P=[14.30077474 +/- 4.90e-9] e_L=[0.0280325 +/- 2.40e-8] (Bud 0.04) cval=[0.3645961050 +/- 1.71e-11] (T 0.36460)"
+  },
+  "C m=15": {
+   "status": "PASS",
+   "detail": "P=[15.77638155 +/- 1.47e-9] e_L=[0.0293128 +/- 5.26e-9] (Bud 0.04) cval=[0.3553678684 +/- 3.89e-11] (T 0.35537)"
+  },
+  "C m=16": {
+   "status": "PASS",
+   "detail": "P=[16.97382178 +/- 3.17e-10] e_L=[0.0323498 +/- 2.42e-8] (Bud 0.04) cval=[0.3483016840 +/- 4.65e-11] (T 0.34831)"
+  },
+  "C.max": {
+   "status": "PASS",
+   "detail": "argmax m=1 UP=[0.4920076682 +/- 3.31e-11]"
+  },
+  "E m=3": {
+   "status": "PASS",
+   "detail": "P=[1.880505132 +/- 4.73e-10] e_L=[0.0453317 +/- 4.17e-8] (Bud 0.06) cval=[0.4714020562 +/- 1.45e-11] (T 0.47141)"
+  },
+  "E m=4": {
+   "status": "PASS",
+   "detail": "P=[2.425991457 +/- 4.02e-10] e_L=[0.0616216 +/- 1.83e-8] (Bud 0.08) cval=[0.4622771820 +/- 7.54e-12] (T 0.46228)"
+  },
+  "E m=5": {
+   "status": "PASS",
+   "detail": "P=[3.554210627 +/- 9.85e-11] e_L=[0.0721928 +/- 5.6e-10] (Bud 0.10) cval=[0.4444678065 +/- 1.43e-11] (T 0.44447)"
+  },
+  "E m=6": {
+   "status": "PASS",
+   "detail": "P=[4.334476666 +/- 1.98e-10] e_L=[0.0893138 +/- 4.80e-8] (Bud 0.12) cval=[0.4332444920 +/- 2.25e-11] (T 0.43325)"
+  },
+  "E m=7": {
+   "status": "PASS",
+   "detail": "P=[5.511843789 +/- 8.03e-11] e_L=[0.102548 +/- 2.81e-7] (Bud 0.14) cval=[0.4174981919 +/- 1.78e-11] (T 0.41750)"
+  },
+  "E m=8": {
+   "status": "PASS",
+   "detail": "P=[6.325866032 +/- 5.53e-11] e_L=[0.124244 +/- 4.48e-7] (Bud 0.17) cval=[0.4076416365 +/- 2.02e-11] (T 0.40765)"
+  },
+  "E m=9": {
+   "status": "PASS",
+   "detail": "P=[7.690363270 +/- 4.66e-10] e_L=[0.136929 +/- 3.04e-7] (Bud 0.18) cval=[0.3919481506 +/- 2.70e-12] (T 0.39195)"
+  },
+  "E m=10": {
+   "status": "PASS",
+   "detail": "P=[8.681647266 +/- 3.40e-10] e_L=[0.159439 +/- 4.93e-7] (Bud 0.21) cval=[0.3817130135 +/- 1.71e-11] (T 0.38172)"
+  },
+  "E m=11": {
+   "status": "PASS",
+   "detail": "P=[10.04969757 +/- 2.47e-9] e_L=[0.175975 +/- 4.39e-7] (Bud 0.23) cval=[0.3684529702 +/- 2.57e-11] (T 0.36846)"
+  },
+  "E m=12": {
+   "status": "PASS",
+   "detail": "P=[11.03767112 +/- 3.23e-9] e_L=[0.204844 +/- 4.09e-7] (Bud 0.27) cval=[0.3598054582 +/- 3.26e-11] (T 0.35981)"
+  },
+  "E m=13": {
+   "status": "PASS",
+   "detail": "P=[12.56210538 +/- 5.69e-10] e_L=[0.220474 +/- 4.83e-7] (Bud 0.29) cval=[0.3470860579 +/- 3.98e-11] (T 0.34709)"
+  },
+  "E m=14": {
+   "status": "PASS",
+   "detail": "P=[13.70141395 +/- 4.93e-9] e_L=[0.250268 +/- 4.44e-8] (Bud 0.33) cval=[0.3384837052 +/- 1.26e-11] (T 0.33849)"
+  },
+  "E m=15": {
+   "status": "PASS",
+   "detail": "P=[15.20723618 +/- 4.81e-9] e_L=[0.271413 +/- 3.84e-8] (Bud 0.36) cval=[0.3277417511 +/- 2.73e-11] (T 0.32775)"
+  },
+  "E m=16": {
+   "status": "PASS",
+   "detail": "P=[16.32406314 +/- 2.38e-9] e_L=[0.310126 +/- 4.47e-7] (Bud 0.41) cval=[0.3204923080 +/- 3.75e-11] (T 0.32050)"
+  },
+  "D.0": {
+   "status": "PASS",
+   "detail": "264 degrees, 21 pairs, bad=[]"
+  },
+  "D[17,32]": {
+   "status": "PASS",
+   "detail": "Bud 0.10; all degrees K1,R0,L1,L2"
+  },
+  "D[33,64]": {
+   "status": "PASS",
+   "detail": "Bud 0.20; all degrees K1,R0,L1,L2"
+  },
+  "D[65,100]": {
+   "status": "PASS",
+   "detail": "Bud 0.40; all degrees K1,R0,L1,L2"
+  },
+  "D[101,160]": {
+   "status": "PASS",
+   "detail": "Bud 1.0; all degrees K1,R0,L1,L2"
+  },
+  "D[161,200]": {
+   "status": "PASS",
+   "detail": "Bud 1.8; all degrees K1,R0,L1,L2"
+  },
+  "D[201,250]": {
+   "status": "PASS",
+   "detail": "Bud 6.0; all degrees K1,R0,L1,L2"
+  },
+  "D[251,280]": {
+   "status": "PASS",
+   "detail": "Bud 20; all degrees K1,R0,L1,L2"
+  },
+  "D m=17": {
+   "status": "PASS",
+   "detail": "UP(cval)=[0.3397739182 +/- 2.26e-11] < 0.33978"
+  },
+  "D m=32": {
+   "status": "PASS",
+   "detail": "UP(cval)=[0.2526489858 +/- 3.72e-11] < 0.25265"
+  },
+  "D m=33": {
+   "status": "PASS",
+   "detail": "UP(cval)=[0.2481100398 +/- 2.87e-11] < 0.24812"
+  },
+  "D m=64": {
+   "status": "PASS",
+   "detail": "UP(cval)=[0.1622103244 +/- 4.67e-11] < 0.16222"
+  },
+  "D m=65": {
+   "status": "PASS",
+   "detail": "UP(cval)=[0.1604365056 +/- 4.89e-11] < 0.16044"
+  },
+  "D m=100": {
+   "status": "PASS",
+   "detail": "UP(cval)=[0.1160661791 +/- 1.43e-11] < 0.11607"
+  },
+  "D m=101": {
+   "status": "PASS",
+   "detail": "UP(cval)=[0.1153271142 +/- 1.65e-12] < 0.11533"
+  },
+  "D m=160": {
+   "status": "PASS",
+   "detail": "UP(cval)=[0.07919796823 +/- 4.00e-12] < 0.07920"
+  },
+  "D m=161": {
+   "status": "PASS",
+   "detail": "UP(cval)=[0.07888558316 +/- 7.56e-13] < 0.07889"
+  },
+  "D m=200": {
+   "status": "PASS",
+   "detail": "UP(cval)=[0.06554583008 +/- 4.08e-12] < 0.06555"
+  },
+  "D m=201": {
+   "status": "PASS",
+   "detail": "UP(cval)=[0.06570256460 +/- 3.08e-12] < 0.06571"
+  },
+  "D m=250": {
+   "status": "PASS",
+   "detail": "UP(cval)=[0.05422737453 +/- 3.22e-12] < 0.05423"
+  },
+  "D m=251": {
+   "status": "PASS",
+   "detail": "UP(cval)=[0.05503841318 +/- 4.37e-12] < 0.05504"
+  },
+  "D m=280": {
+   "status": "PASS",
+   "detail": "UP(cval)=[0.04983003060 +/- 4.44e-12] < 0.04984"
+  },
+  "D.stair": {
+   "status": "PASS",
+   "detail": "all six staircase lines"
+  },
+  "D.1": {
+   "status": "PASS",
+   "detail": "chains 4..16, 2..14, 1..15: every cell EG, ED nondecreasing"
+  },
+  "D.2": {
+   "status": "PASS",
+   "detail": "7 off-end runs below their odd envelopes in every cell"
+  },
+  "D.3": {
+   "status": "PASS",
+   "detail": "wrong-direction check (flag D3_wrong_direction) UP(ED_383(16)) <= UP(ED_383(4)) is False (must be False)"
+  },
+  "D.4": {
+   "status": "PASS",
+   "detail": "LO(P_{m+1}) > UP(P_m), m=1..299"
+  }
+ },
+ "verdict_lines": {
+  "INSTRUMENT (A except A.2b; sha)": true,
+  "B items behave as stated": true,
+  "TABLE 1": true,
+  "TABLE 2": true,
+  "TABLE 3": true,
+  "A.2b (separate prediction)": true
+ },
+ "verdict_words": {
+  "INSTRUMENT (A except A.2b; sha)": "PASS",
+  "B items behave as stated": "PASS",
+  "TABLE 1": "HOLD",
+  "TABLE 2": "HOLD",
+  "TABLE 3": "HOLD",
+  "A.2b (separate prediction)": "PASS"
+ },
+ "status_counts": {
+  "PASS": 74,
+  "FAIL": 0,
+  "REFUSED": 0,
+  "VOID": 0,
+  "MISSING": 0
+ }
+}

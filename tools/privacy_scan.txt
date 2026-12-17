@@ -1,0 +1,3 @@
+control: PASS (planted: 5 hit(s) via base64/hex/plain; look-alikes: 0 hit(s))
+.: 0 finding(s)
+Result: CLEAN

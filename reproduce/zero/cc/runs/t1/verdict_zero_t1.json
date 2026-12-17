@@ -1,0 +1,65 @@
+{
+ "overall": "HOLD",
+ "items": {
+  "C0": {
+   "status": "PASS",
+   "detail": "m=280 eta0=17 Bud=20: e_L=[9.8415841 +/- 1.80e-8] S0max=[0.89400031 +/- 3.68e-10] UP(cval)=[0.0498300305956 +/- 3.82e-14] < 0.04984"
+  },
+  "N1": {
+   "status": "PASS",
+   "detail": "certified fail: cell 383 LO(S0)=[1.0874574 +/- 4.68e-8]"
+  },
+  "Z1": {
+   "status": "PASS",
+   "detail": "m=320 eta0=19 Bud=1: e_L=[0.72719439 +/- 1.69e-9] S0max=[0.42284226 +/- 2.95e-9] UP(cval)=[0.0469442115521 +/- 1.87e-14] < 0.04695"
+  },
+  "Z2": {
+   "status": "PASS",
+   "detail": "m=453 eta0=20 Bud=1: e_L=[0.71700673 +/- 1.79e-9] S0max=[0.42068001 +/- 3.91e-9] UP(cval)=[0.0357043529418 +/- 2.32e-14] < 0.03571"
+  },
+  "Z3": {
+   "status": "PASS",
+   "detail": "m=320 eta0=35/2 Bud=8: e_L=[6.0772518 +/- 4.92e-8] S0max=[0.84096390 +/- 3.16e-9] UP(cval)=[0.0445025184731 +/- 4.37e-14] < 0.04451"
+  },
+  "Z4": {
+   "status": "PASS",
+   "detail": "m=320 eta0=513/20 Bud=1/20: e_L=[0.030347206 +/- 4.43e-10] S0max=[0.034370495 +/- 9.77e-11] UP(cval)=[0.0582373346922 +/- 2.81e-14] < 0.05824"
+  },
+  "N2": {
+   "status": "PASS",
+   "detail": "certified fail: cell 0 LO(S0)=[1.1495747 +/- 3.44e-8], cell 383 LO(S0)=[1.5792266 +/- 1.35e-8]"
+  },
+  "N3": {
+   "status": "PASS",
+   "detail": "certified fail: cell 383 LO(S0)=[3.8651098 +/- 2.54e-8]"
+  },
+  "N4": {
+   "status": "PASS",
+   "detail": "planted UP(S0max)=[0.00214224 +/- 2.31e-9] < 0.02 <= honest Z1 LO(S0max)=[0.422842 +/- 2.58e-7]"
+  },
+  "F": {
+   "status": "PASS",
+   "detail": "Z1 F.2 margin [18.3460 +/- 2.88e-5], F.4 eta0^2=361, F.5 eta0-h=17/2 | Z2 F.2 margin [19.1687 +/- 3.26e-5], F.4 eta0^2=400, F.5 eta0-h=9 | Z3 F.2 margin [16.9755 +/- 3.04e-6], F.4 eta0^2=1225/4, F.5 eta0-h=31/4 | Z4 F.2 margin [24.4318 +/- 2.60e-5], F.4 eta0^2=263169/400, F.5 eta0-h=473/40"
+  },
+  "S1": {
+   "status": "PASS",
+   "detail": "Z1 [0.422842 +/- 2.58e-7] in [0.40, 0.45], Z2 [0.420680 +/- 1.40e-8] in [0.40, 0.45], Z3 [0.840964 +/- 1.04e-7] in [0.80, 0.88], Z4 [0.0343705 +/- 5.10e-9] in [0.030, 0.040]"
+  },
+  "S2": {
+   "status": "PASS",
+   "detail": "CONSISTENCY (not evidence): S0max(Z2)/S0max(Z1) = [0.99488641 +/- 2.88e-9], band [0.97, 1.02]"
+  },
+  "H": {
+   "status": "PASS",
+   "detail": "PREDICTION (height order, m=320, 513/20 < 19 < 35/2): S0max: [0.0343705 +/- 5.10e-9] < [0.422842 +/- 2.58e-7] < [0.840964 +/- 1.04e-7]; e_D: [0.0288086 +/- 4.92e-9] < [0.724857 +/- 2.05e-7] < [6.07461 +/- 6.58e-7]"
+  },
+  "S4": {
+   "status": "PASS",
+   "detail": "worst S0 cell is 383 (certified, vs all cells and block S) in Z1, Z2, Z3, Z4"
+  },
+  "NULL": {
+   "status": "PASS",
+   "detail": "intrinsic-ceiling null (FAIL at every height for m >= 305) REFUTED by certified HOLDs at m=320 and m=453; c-values: Z1 c=[0.0469442 +/- 1.16e-8] vs null (quad [0.0308 +/- 3.47e-5], pow [0.0409 +/- 8.40e-6]): NOT EVIDENCE (within 5%) | Z2 c=[0.0357044 +/- 4.71e-8] vs null (quad [0.0517 +/- 2.28e-5], pow [0.0260 +/- 1.29e-5]): NOT EVIDENCE (within 5%) | Z3 c=[0.0445025 +/- 1.85e-8] vs null (quad [0.0228 +/- 1.83e-5], pow [0.0132 +/- 4.80e-5]): NOT EVIDENCE (within 5%) | Z4 c=[0.0582373 +/- 3.47e-8] vs null (quad [0.279 +/- 1.83e-4], pow [0.291 +/- 2.94e-4]): differs >5% (height effect of the closed form; not a theory test)"
+  }
+ }
+}
