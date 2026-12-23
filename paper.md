@@ -21,7 +21,7 @@ The heat dial of an L-function is the amount of heat-equation warming needed bef
 Bruijn proved in 1950 that dial setting 1/2 is enough for the Riemann zeta function, and his strip theorem gives the same 1/2 for every function here; the Riemann hypothesis would make it 0. Delta gives a ladder of
 L-functions, one per power m. Our method measures, from far above the zeros, how strongly the Gamma factor pulls them
 to the line, and pays for the unknown coefficients by their worst-case size. Each rung adds pull, but the worst-case
-noise grows too; at a fixed height the noise wins near m = 300. Raising the height one step each time m + 1 doubles
+noise grows too; at a fixed height the noise takes over near m = 300. Raising the height one step each time m + 1 doubles
 keeps the noise level, and then the bound falls like the height over the degree. We certify that for every m up to
 20000; we do not claim it beyond.
 
@@ -354,7 +354,7 @@ At our dated search floor (arXiv to 2026-12-16, Zenodo to 2026-12-17, INSPIRE, C
 ## 11. Methods and review status
 
 The proof, the computation specs, the instruments, the independent recomputation and the referee rounds were done by
-the authors with AI assistance, under pass/fail bars sealed before each run. Internal hostile referee rounds: five on the lemma, its spec and the first run (A-E, E after the run), two before the raised-height runs (Z1, Z2), none after the rate run, one on the published chain at degree d (F), one on the kernel facts of section 4 (G) and one on the release text (REL1) (all HOLD or HOLD with fixes; fixes applied). No step is kernel-checked in a proof assistant. Not yet reviewed by
+the authors with AI assistance, under pass/fail bars sealed before each run. Internal strict referee rounds: five on the lemma, its spec and the first run (A-E, E after the run), two before the raised-height runs (Z1, Z2), none after the rate run, one on the published chain at degree d (F), one on the kernel facts of section 4 (G) and one on the release text (REL1) (all HOLD or HOLD with fixes; fixes applied). No step is kernel-checked in a proof assistant. Not yet reviewed by
 a human expert.
 
 ## 12. Open doors

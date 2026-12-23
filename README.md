@@ -22,7 +22,7 @@ Moki & Julio · 2026 · v1.0.1
 
 **The question.** Some functions have special points called zeros, which are like the notes an instrument plays. The Riemann hypothesis and its cousins say that all the notes lie on one line. Nobody can prove that here, so we ask a gentler question. If you warm the function, the way heat spreads through metal, how much warming puts every note on the line? In 1950 N. G. de Bruijn's work gave the answer 1/2 at most. How much better can we do as the functions grow?
 
-**The analogy.** Picture a microphone above a choir. Each rung adds singers, so the chorus that pulls the notes into line gets louder. Each new singer also brings chatter: numbers we do not know, so we assume the worst. If the microphone stays put, the chatter finally drowns the chorus. Raise it a little each time the choir doubles, and the chorus wins.
+**The analogy.** Picture a microphone above a choir. Each rung adds singers, so the chorus that pulls the notes into line gets louder. Each new singer also brings chatter: numbers we do not know, so we assume the worst. If the microphone stays put, the chatter finally drowns the chorus. Raise it a little each time the choir doubles, and the chorus stays louder.
 
 **The surprise.** In our last release we guessed that the method would hit a wall. At a fixed height it does, by rung 320. But the wall was where we put the microphone, not the functions. Raise it as you climb, and the same method works all the way to rung 20,000.
 
@@ -130,9 +130,9 @@ it is a statement about the method at that height, not about the L-function.
 
 Our release [debruijn-newman-every-newform](https://github.com/Hashirama1337s/debruijn-newman-every-newform) (v1.0.1,
 DOI 10.5281/zenodo.25314965) says, in its open door on symmetric powers: "At some degree the noise should win." That
-sentence is true only at a fixed measuring height. At height 17 the noise does win (certified at m = 320). When the
-height rises with the degree, it did not win at any degree we ran, up to m = 20000. The door asked for "a threshold
-degree"; what we found instead is a rate. The earlier release's theorem is unaffected; that guess, read as a wall near m = 300, was wrong: raising the height moved the wall past m = 20000. Whether some degree defeats every height is open; our own schedule meets check K7 near m = 85000. The
+sentence is true only at a fixed measuring height. At height 17 the noise does take over (certified at m = 320). When the
+height rises with the degree, it did not take over at any degree we ran, up to m = 20000. The door asked for "a threshold
+degree"; what we found instead is a rate. The earlier release's theorem is unaffected; that guess, read as a wall near m = 300, was wrong: raising the height moved the wall past m = 20000. Whether some degree is out of reach at every height is open; our own schedule meets check K7 near m = 85000. The
 next version of that README will point here.
 
 ## What we do not claim
@@ -218,7 +218,7 @@ with m >= 2; for each of them the 1950 value 1/2 stood. That search is a floor, 
 **Where we are.** Proved for m = 1 to 20000: three computations, each under a pass/fail bar sealed (hashed) before it
 ran, all three held. They cover 20000 degrees with no gap, controls that reproduce earlier runs ball for ball, controls
 that must fail and did, and planted errors that were caught. An independent second implementation of the first run
-agrees to 10 significant digits at nine degrees; it had seen some target-like numbers and says so. A float recomputation of the rate run at two degrees agrees within 0.1%. Internal hostile
+agrees to 10 significant digits at nine degrees; it had seen some target-like numbers and says so. A float recomputation of the rate run at two degrees agrees within 0.1%. Internal strict
 referee rounds read the lemma, its amendment, the published chain it rests on and the kernel facts, and found no step that fails; two kernel steps that were mis-justified as drafted are repaired in the text; the text fixes they asked for are in. Not
 claimed: anything past m = 20000, that the dial tends to 0, or anything about the Riemann hypothesis. Not yet reviewed
 by a human expert.
@@ -228,7 +228,7 @@ for Delta and below 2 log2(m)/m up to m = 20000. The method has its own next wal
 certified check (K7 in the lemma amendment) fails near m = 85000, and the condition p1 < 4/3 that the lemma's section 4 needs fails near
 m = 10^7. Going past them needs a faster height rule or a new contraction step, not more computing.
 
-## How we would attack the next level
+## How we would take the next step
 
 The next question is the limit: does c_m tend to 0 for all m? The rate run reuses the sealed lemma with one change (the
 cut point moves right as m grows) and stops on two walls: the certified check K7 near m = 85000, and the condition p1 < 4/3 that the lemma's section 4 needs near m = 10^7 (p1 is a second derivative of the Gamma factor at the measuring height; it grows
@@ -295,7 +295,7 @@ Version 1.0.1. DOI: [10.5281/zenodo.25332220](https://doi.org/10.5281/zenodo.253
 - Shipped lab files have three lab folder names replaced by placeholders ([PATCHES.md](PATCHES.md)); the full result
   folders (about 190 MB of per-cell runs) are not shipped, only the verdicts and the per-degree tables.
 - Method: the proof, the computation specs, the instruments, the independent recomputation and the referee rounds were
-  done by the authors with AI assistance, under pass/fail bars sealed before each run; checked by internal hostile
+  done by the authors with AI assistance, under pass/fail bars sealed before each run; checked by internal strict
   referee rounds, one independent second implementation of the first run (not blind; exposure disclosed in paper.md) and a float recomputation of the rate run at two degrees (not rigorous, not blind); not yet
   reviewed by a human expert.
 
