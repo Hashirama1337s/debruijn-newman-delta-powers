@@ -1,60 +1,39 @@
 # Heat-dial bounds for the symmetric powers of Ramanujan's Delta, certified below 2 log2(m)/m up to m = 20000
 
-**Ramanujan's Delta function builds a ladder of L-functions, one for each power m, of growing degree. Warm any of them with the heat equation and every zero is on one line once the dial passes a proved bound: 0.49201 for Delta itself (published in our earlier release; reproduced here), and below 2 log2(m)/m for every power m from 2 to 20000, down to below 0.0014 at m = 20000. The classical 1950 guarantee is 1/2 on every rung. Proved, with every constant certified under rules sealed before the runs; not yet reviewed by a human expert.**
+**Ramanujan's Delta function builds a ladder of ever more complicated functions. We prove a limit on how much "warming" each of the first 20,000 rungs needs before all its zeros line up, and that limit falls below 0.0014 at the top.**
+![Ramanujan's ladder: Twenty thousand functions, one method, and no zero ever looked at. 20,000 rungs, each with a proved heat-dial bound.](brand/header.svg)
 
 [![DOI 10.5281/zenodo.25332220](brand/doi.svg)](https://doi.org/10.5281/zenodo.25332220) ![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
 
-Moki & Julio · 2026 · v1.0
+Moki & Julio · 2026 · v1.0.1
 
 **Read** [paper.md](paper.md) · **Data** [data/delta_powers_c.csv](data/delta_powers_c.csv) · **DOI** [10.5281/zenodo.25332220](https://doi.org/10.5281/zenodo.25332220)
 
+## At a glance
+
+| | |
+|---|---|
+| **What we found** | Every rung from 1 to 20,000 has a proved limit below the 1950 value of 1/2: 0.485 at m = 2, 0.0499 at m = 280, below 0.0014 at m = 20000. From m = 2 on, the limit is below 2 log2(m)/m. |
+| **How sure we are** | Proved, with every constant certified under rules sealed before the runs. Not yet reviewed by a human expert. |
+| **Still open** | Anything past m = 20000, and whether the dial tends to 0. Nothing here bears on the Riemann hypothesis. |
+
 ## In plain words
 
-**The question.** Mathematicians attach to many objects a function called an L-function. Its zeros are like the notes
-the object plays, and the Riemann hypothesis and its cousins say that all the notes lie on one straight line. Nobody can
-prove that for the functions here. In 1950 N. G. de Bruijn asked a gentler question: put the function on a dial that
-"warms" it, in the sense of the heat equation, and ask how much warming is needed before every note is on the line. He
-proved that dial setting 1/2 is enough for the Riemann zeta function, and his strip theorem gives the same 1/2 for every function here. Ramanujan's Delta function gives not one L-function but a whole ladder:
-its symmetric powers, one for each m = 1, 2, 3, ..., where rung m has degree m + 1 (it plays m + 1 "voices" at once).
-How far below 1/2 can the dial go, rung by rung, as the ladder climbs?
+**The question.** Some functions have special points called zeros, which are like the notes an instrument plays. The Riemann hypothesis and its cousins say that all the notes lie on one line. Nobody can prove that here, so we ask a gentler question. If you warm the function, the way heat spreads through metal, how much warming puts every note on the line? In 1950 N. G. de Bruijn's work gave the answer 1/2 at most. How much better can we do as the functions grow?
 
-**The analogy.** Picture a microphone hanging above a choir. Each rung of the ladder adds singers, so the chorus (the
-pull that brings the notes to the line) gets louder. But each new singer also brings chatter (the coefficients we do not
-know, of which we use only a worst-case size). With the microphone at a fixed height, the chatter grows faster than the
-chorus and finally drowns it. Raise the microphone one step every time the choir doubles, and the chatter stays at the
-same level while the chorus keeps growing.
+**The analogy.** Picture a microphone above a choir. Each rung adds singers, so the chorus that pulls the notes into line gets louder. Each new singer also brings chatter: numbers we do not know, so we assume the worst. If the microphone stays put, the chatter finally drowns the chorus. Raise it a little each time the choir doubles, and the chorus wins.
 
-**The surprise.** In our previous release we wrote "At some degree the noise should win." At a fixed height it does: with
-the microphone at height 17 our method works up to m = 280 and is certified to fail at m = 320. That wall was the height,
-not the functions. Raised in steps as m grows, the same method, same lemma (with one amendment: the cut point may move) and nearly the same engine, works at every
-m from 281 to 20000, and the bound keeps falling overall (it ticks up slightly where the height steps up), roughly like the height divided by the degree: below 2 log2(m)/m at every
-m from 2 to 20000.
+**The surprise.** In our last release we guessed that the method would hit a wall. At a fixed height it does, by rung 320. But the wall was where we put the microphone, not the functions. Raise it as you climb, and the same method works all the way to rung 20,000.
 
-**What nobody knew.** As far as our dated search found (arXiv, Zenodo, INSPIRE, Crossref and the citation trails of the
-closest papers, to 2026-12-17), nobody had published a de Bruijn-Newman bound below 1/2 for any symmetric power of Delta
-with m >= 2; for each of them the 1950 value 1/2 stood. That search is a floor, not proof of absence. So, at that floor, these are the first de Bruijn-Newman bounds below 1/2 for symmetric power L-functions Sym^m with m >= 2, the first below 1/2 for a cuspidal L-function of degree 3 or more that is neither automorphically induced nor of Artin type (Sym^m Delta has infinite Galois image), and the first explicit upper bounds for a family of such L-functions that fall as the degree grows (certified c_m < 2 log2(m)/m for every 2 <= m <= 20000; the limit for all m is not claimed). Decay in other directions is already published: in degree 1, Murphy (Zenodo, doi:10.5281/zenodo.23931764, v2.1.0) bounds the constant of every real primitive Dirichlet character of conductor N >= 10^8 by an explicit T(l) + b(l)/2 with l = log(N/pi), behaving like sqrt(5) log log N / log N (a decay in the conductor aspect, stated there as not kernel-checked and unrefereed); in function fields, Andrade, Chang and Miller (arXiv:1310.3477) show the Newman constant of the reduction of a cubic mod p equals log(|a_p|/(2 sqrt p)), so by Sato-Tate it tends to 0 along a sequence of primes, with constants <= 0 and fixed degree. Ours is the degree aspect at fixed level.
+**What nobody knew.** As far as our dated search found, nobody had published a bound below 1/2 for any rung from the second up.
 
-**Where we are.** Proved for m = 1 to 20000: three computations, each under a pass/fail bar sealed (hashed) before it
-ran, all three held. They cover 20000 degrees with no gap, controls that reproduce earlier runs ball for ball, controls
-that must fail and did, and planted errors that were caught. An independent second implementation of the first run
-agrees to 10 significant digits at nine degrees; it had seen some target-like numbers and says so. A float recomputation of the rate run at two degrees agrees within 0.1%. Internal hostile
-referee rounds read the lemma, its amendment, the published chain it rests on and the kernel facts, and found no step that fails; two kernel steps that were mis-justified as drafted are repaired in the text; the text fixes they asked for are in. Not
-claimed: anything past m = 20000, that the dial tends to 0, or anything about the Riemann hypothesis. Not yet reviewed
-by a human expert.
+**Where we are.** Proved for every rung from 1 to 20,000, with no gaps. All three sealed computations held, and an independent second program agrees with the first of them.
 
-**Why it matters.** The dial turns a yes-or-no question (are all the notes on the line?) into a measurement. Here the
-measurement is taken along a whole ladder of growing degree, and it falls the way a simple picture predicts: height
-over degree. It also corrects a guess of ours in public: the wall we expected was a choice of where to listen, not a
-property of the functions.
+**Why it matters.** The dial turns a yes-or-no question into a measurement, and a measurement can be improved. Here it improves along a whole ladder of functions, in the way a simple picture predicts.
 
-**Magic-trick line.** We never see a single zero of any of these 20,000 functions, and we never use a single
-coefficient beyond its worst-case size, yet we promise how soon all the zeros of each one fall into line, and the
-promise gets sharper as the functions get bigger.
+**Magic-trick line.** We never look at a single zero of any of these 20,000 functions, yet we can promise how soon all of them fall into line.
 
-**Ceiling line.** 1/2 is the 1950 guarantee on every rung; 0 is what the Riemann hypothesis would give; we sit at 0.49201
-for Delta and below 2 log2(m)/m up to m = 20000. The method has its own next walls: with this height schedule one
-certified check (K7 in the lemma amendment) fails near m = 85000, and the condition p1 < 4/3 that the lemma's section 4 needs fails near
-m = 10^7. Going past them needs a faster height rule or a new contraction step, not more computing.
+**Ceiling line.** 0 is what the Riemann hypothesis would give; we are still above it on every rung. The method meets its next wall near m = 85000, and passing it needs a change to the method, not more computing.
 
 If you want to build on this: every bound is in [data/delta_powers_c.csv](data/delta_powers_c.csv) (one row per degree,
 with its height and budget), the engine and driver of the rate run are in [reproduce/zero/t2/](reproduce/zero/t2/), the
@@ -218,6 +197,35 @@ pin, `python tools/build_data.py --check` rebuilds the data and every table from
 Every pre-registered test of this release is listed with its ledger verdict in [SCORECARD.md](SCORECARD.md) (all three); the wall test and the rate run also have their own cards: [scorecards/ZERO-T1/SCORECARD.md](scorecards/ZERO-T1/SCORECARD.md) (the wall test, HOLD, with a disclosed
 slip in a descriptive line) and [scorecards/ZERO-T2/SCORECARD.md](scorecards/ZERO-T2/SCORECARD.md) (the rate run,
 HOLD). Three sealed tests, three held, none failed, none void.
+
+## The longer story
+
+The short version above leaves out details, credits and exact search dates. Here they are in full.
+
+**The claim in full.** Ramanujan's Delta function builds a ladder of L-functions, one for each power m, of growing degree. Warm any of them with the heat equation and every zero is on one line once the dial passes a proved bound: 0.49201 for Delta itself (published in our earlier release; reproduced here), and below 2 log2(m)/m for every power m from 2 to 20000, down to below 0.0014 at m = 20000. The classical 1950 guarantee is 1/2 on every rung. Proved, with every constant certified under rules sealed before the runs; not yet reviewed by a human expert.
+
+**The surprise.** In our previous release we wrote "At some degree the noise should win." At a fixed height it does: with
+the microphone at height 17 our method works up to m = 280 and is certified to fail at m = 320. That wall was the height,
+not the functions. Raised in steps as m grows, the same method, same lemma (with one amendment: the cut point may move) and nearly the same engine, works at every
+m from 281 to 20000, and the bound keeps falling overall (it ticks up slightly where the height steps up), roughly like the height divided by the degree: below 2 log2(m)/m at every
+m from 2 to 20000.
+
+**What nobody knew.** As far as our dated search found (arXiv, Zenodo, INSPIRE, Crossref and the citation trails of the
+closest papers, to 2026-12-17), nobody had published a de Bruijn-Newman bound below 1/2 for any symmetric power of Delta
+with m >= 2; for each of them the 1950 value 1/2 stood. That search is a floor, not proof of absence. So, at that floor, these are the first de Bruijn-Newman bounds below 1/2 for symmetric power L-functions Sym^m with m >= 2, the first below 1/2 for a cuspidal L-function of degree 3 or more that is neither automorphically induced nor of Artin type (Sym^m Delta has infinite Galois image), and the first explicit upper bounds for a family of such L-functions that fall as the degree grows (certified c_m < 2 log2(m)/m for every 2 <= m <= 20000; the limit for all m is not claimed). Decay in other directions is already published: in degree 1, Murphy (Zenodo, doi:10.5281/zenodo.23931764, v2.1.0) bounds the constant of every real primitive Dirichlet character of conductor N >= 10^8 by an explicit T(l) + b(l)/2 with l = log(N/pi), behaving like sqrt(5) log log N / log N (a decay in the conductor aspect, stated there as not kernel-checked and unrefereed); in function fields, Andrade, Chang and Miller (arXiv:1310.3477) show the Newman constant of the reduction of a cubic mod p equals log(|a_p|/(2 sqrt p)), so by Sato-Tate it tends to 0 along a sequence of primes, with constants <= 0 and fixed degree. Ours is the degree aspect at fixed level.
+
+**Where we are.** Proved for m = 1 to 20000: three computations, each under a pass/fail bar sealed (hashed) before it
+ran, all three held. They cover 20000 degrees with no gap, controls that reproduce earlier runs ball for ball, controls
+that must fail and did, and planted errors that were caught. An independent second implementation of the first run
+agrees to 10 significant digits at nine degrees; it had seen some target-like numbers and says so. A float recomputation of the rate run at two degrees agrees within 0.1%. Internal hostile
+referee rounds read the lemma, its amendment, the published chain it rests on and the kernel facts, and found no step that fails; two kernel steps that were mis-justified as drafted are repaired in the text; the text fixes they asked for are in. Not
+claimed: anything past m = 20000, that the dial tends to 0, or anything about the Riemann hypothesis. Not yet reviewed
+by a human expert.
+
+**Ceiling line.** 1/2 is the 1950 guarantee on every rung; 0 is what the Riemann hypothesis would give; we sit at 0.49201
+for Delta and below 2 log2(m)/m up to m = 20000. The method has its own next walls: with this height schedule one
+certified check (K7 in the lemma amendment) fails near m = 85000, and the condition p1 < 4/3 that the lemma's section 4 needs fails near
+m = 10^7. Going past them needs a faster height rule or a new contraction step, not more computing.
 
 ## How we would attack the next level
 
