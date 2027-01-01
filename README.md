@@ -16,11 +16,11 @@ Moki & Julio · 2026 · v1.0.1
 |---|---|
 | **What we found** | Every rung from 1 to 20,000 has a proved limit below the 1950 value of 1/2: 0.485 at m = 2, 0.0499 at m = 280, below 0.0014 at m = 20000. From m = 2 on, the limit is below 2 log2(m)/m. |
 | **How sure we are** | Proved, with every constant certified under rules sealed before the runs. Not yet reviewed by a human expert. |
-| **Still open** | Anything past m = 20000, and whether the dial tends to 0. Nothing here bears on the Riemann hypothesis. |
+| **Still open** | Anything past m = 20000, and whether the dial tends to 0 (two outside claims of December 2026 would settle both, see below). Nothing here bears on the Riemann hypothesis. |
 
 ## In plain words
 
-**The question.** Some functions have special points called zeros, which are like the notes an instrument plays. The Riemann hypothesis and its cousins say that all the notes lie on one line. Nobody can prove that here, so we ask a gentler question. If you warm the function, the way heat spreads through metal, how much warming puts every note on the line? In 1950 N. G. de Bruijn's work gave the answer 1/2 at most. How much better can we do as the functions grow?
+**The question.** Some functions have special points called zeros, which are like the notes an instrument plays. The Riemann hypothesis and its cousins say that all the notes lie on one line. We do not prove that here, so we ask a gentler question. If you warm the function, the way heat spreads through metal, how much warming puts every note on the line? In 1950 N. G. de Bruijn's work gave the answer 1/2 at most. How much better can we do as the functions grow?
 
 **The analogy.** Picture a microphone above a choir. Each rung adds singers, so the chorus that pulls the notes into line gets louder. Each new singer also brings chatter: numbers we do not know, so we assume the worst. If the microphone stays put, the chatter finally drowns the chorus. Raise it a little each time the choir doubles, and the chorus stays louder.
 
@@ -132,8 +132,7 @@ Our release [debruijn-newman-every-newform](https://github.com/Hashirama1337s/de
 DOI 10.5281/zenodo.25314965) says, in its open door on symmetric powers: "At some degree the noise should win." That
 sentence is true only at a fixed measuring height. At height 17 the noise does take over (certified at m = 320). When the
 height rises with the degree, it did not take over at any degree we ran, up to m = 20000. The door asked for "a threshold
-degree"; what we found instead is a rate. The earlier release's theorem is unaffected; that guess, read as a wall near m = 300, was wrong: raising the height moved the wall past m = 20000. Whether some degree is out of reach at every height is open; our own schedule meets check K7 near m = 85000. The
-next version of that README will point here.
+degree"; what we found instead is a rate. The earlier release's theorem is unaffected; that guess, read as a wall near m = 300, was wrong: raising the height moved the wall past m = 20000. Whether some degree is out of reach at every height is open; our own schedule meets check K7 near m = 85000. That README now points here.
 
 ## What we do not claim
 
@@ -147,7 +146,8 @@ next version of that README will point here.
 - **Not every cuspidal form of degree >= 3.** Two unrefereed 2026 preprints by B. Liu (arXiv:2610.26835 and
   arXiv:2612.00545, read at abstract level) would, together with de Bruijn's strip theorem, give bounds for
   automorphically induced (finite-order) forms; Liu does not state such a bound. Sym^m Delta is not of that type
-  (Delta has infinite Galois image), so those claims, true or not, say nothing here.
+  (Delta has infinite Galois image), so those claims, true or not, say nothing here. Two wider claims of December 2026 would
+  cover Sym^m Delta: see the note on recent outside proofs.
 - **Not primitivity.** We do not use or claim that L(s, Sym^m Delta) is primitive in the Selberg-class sense.
 - **Not other forms.** Symmetric powers of other level-one forms, of elliptic curves, Maass forms and Rankin-Selberg
   products are not covered (see Open doors).
@@ -237,12 +237,35 @@ slowly with m at this height schedule). The engine `reproduce/zero/t2/zero_engin
 than log2(m), checked in floats for p1 and K7 up to m = 10^8, then one sealed point at m = 10^5 before any table. Open
 collaboration; we only take inbound.
 
+## People carrying these questions further
+
+With thanks. We have not re-run this work, and it is not a review of this repository. The exact version we read is in a
+[dated record](https://hashirama1337s.github.io/for-human-reviewers/outside-work-2027-01-01.md)
+(1 January 2027, SHA-256 `61f950cd143c614ff9412d60aadfdf3da30921bd50d8dec6f70807cb2c6a54dd`).
+
+- **Deep Bhattacharjee** and **Ushashi Bhattacharya** ([preprint and programs](https://github.com/anaxia-research/liouville-energy-rh)) report settings of 0.33 and 0.27 for
+  the symmetric square and cube of the elliptic curve 11a1. That is a neighbour of the ladder here, which is built on Ramanujan's Delta.
+
+**Recent outside proofs (note of 1 January 2027).** With thanks to their authors; we have checked none of these proofs. OpenAI
+([paper and Lean files, 19 December 2026](https://github.com/openai/math/blob/main/lean/docs/386.md)) reports that for every
+elliptic curve over Q, and for all its symmetric powers, all zeros lie on the line. The case of the curves themselves is in
+Lean, and Andrew V. Sutherland's page reports that it [passed every check there](https://math.mit.edu/~drew/openai-bsd/); the symmetric powers
+are in the paper only. Two wider claims are only days old: a further OpenAI release, dated 30 December 2026, with
+a paper and Lean files, and an unsigned Lean project,
+[constantterm/gln](https://github.com/constantterm/gln). Both state the same for every cuspidal L-function of GL(n). For the first we
+found no outside check. For the second, [Sutherland's page](https://math.mit.edu/~drew/gln/) lists six of eight checks passed and two
+without a verdict, and says that such checks do not show whether the formal statements mean what their names suggest. The proof of 19 December is about elliptic curves, not Ramanujan's Delta. If one of the two wider claims stands as we read it, the
+setting is 0 or less for every rung of this ladder, and the bounds here are no longer needed. (This step also uses a theorem of
+Newton and Thorne on the symmetric powers.)
+
 ## Open doors
 
 - **Does the heat dial of Sym^m Delta tend to 0.** Every bound up to m = 20000 sits below 2 log2(m)/m, but at our height
   schedule the method itself stops near m = 85000 (check K7) and the lemma near m = 10^7. A proof for all m needs either a
-  faster height rule or a contraction step that tolerates a larger p1. *Status:* open as far as our dated search found
-  (2026-12-17; arXiv, Zenodo and INSPIRE, de Bruijn-Newman with symmetric power, degree, tends to zero). *Start here:*
+  faster height rule or a contraction step that tolerates a larger p1. *Status:* possibly answered, not settled
+  (updated 1 January 2027): if either of the two wider claims in the note on recent outside proofs stands as we read it, the setting is 0 or less
+  for every m. We found no confirmation by an outside human expert for either. Our own question, whether this method reaches every m, is untouched: no answer found in our
+  search of 1 January 2027. *Start here:*
   section A5 of `reproduce/zero/t2/LEMMA-ZERO-amend1.md` (the ranges of validity) and the rate column of
   `data/delta_powers_c.csv`. *Ceiling:* c_m -> 0 for every m, with an explicit rate.
 - **Where exactly does a fixed height stop.** At height 17 the method holds to m = 280 and fails at m = 320; float runs
@@ -253,13 +276,19 @@ collaboration; we only take inbound.
 - **Every level-one eigenform, then elliptic curves.** Newton and Thorne proved symmetric power functoriality for every
   level-one eigenform (their Theorem A, which this release uses for Delta). The same proof with 11 replaced by k - 1 should give the
   ladder for every level-one form; elliptic curves need conductors, bad Euler factors and root numbers per curve.
-  *Status:* open as far as our dated search found (2026-12-17; arXiv and Zenodo, de Bruijn-Newman with symmetric power).
+  *Status:* partly answered, if the proofs stand (updated 1 January 2027): OpenAI (19 December 2026) reports that for
+  every elliptic curve over Q all zeros of every symmetric power lie on the line; that part is not in their Lean
+  files. Deep Bhattacharjee and Ushashi Bhattacharya report 0.33 and 0.27 for the symmetric square and cube of 11a1.
+  For the other level-one forms we found only the two wider claims in the note on recent outside proofs.
   *Start here:* the Gamma factor G_m in paper.md (section 2) with 11 replaced by k - 1, and the engine's Gamma data.
   *Ceiling:* a ladder of bounds for every level-one form at once, worst case at the smallest weight.
 - **Products of two rungs.** Rankin-Selberg products Sym^a Delta x Sym^b Delta split into rungs of the same ladder
   (Clebsch-Gordan), so a product lemma might bound them by the largest rung involved; whether that lemma needs each
-  factor's lower bound is the first thing to check. *Status:* open as far as our dated search found (2026-12-17; arXiv
-  and Zenodo, de Bruijn-Newman with Rankin-Selberg). *Start here:* `data/delta_powers_c.csv` (the rung bounds) and the
+  factor's lower bound is the first thing to check. *Status:* possibly answered, not settled (updated 1 January 2027):
+  both wider claims in the note on recent outside proofs state the Riemann hypothesis for
+  such products too, which would give a setting of 0 or less. We found no bound of this kind for these products in
+  our search of 1 January 2027. The product lemma meant here is Theorem P of our degree-two release, a known result; we have not
+  applied it to them. *Start here:* `data/delta_powers_c.csv` (the rung bounds) and the
   product lemma of our degree-two release. *Ceiling:* bounds for all Sym^a Delta x Sym^b Delta with a + b <= 20000.
 
 ## Related projects
