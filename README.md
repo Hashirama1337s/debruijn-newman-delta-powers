@@ -2,7 +2,9 @@
 
 **Ramanujan's Delta function builds a ladder of ever more complicated functions. We prove a limit on how much "warming" each of the first 20,000 rungs needs before all its zeros line up, and that limit falls below 0.0014 at the top.**
 
-![Ramanujan's ladder: Twenty thousand functions, one method, and no zero ever looked at. 20,000 rungs, each with a proved heat-dial bound.](brand/header.svg)
+<p align="center"><a href="https://hashirama1337s.github.io/projects/debruijn-newman-delta-powers/"><img src="brand/plate-dark.svg" width="58%" alt="A shell of blue chambers winding inwards, one for each rung, twice as many in every turn, numbered from 1, closing in on a yellow disc, all inside a red ring marked 1/2"></a></p>
+
+<p align="center"><b>How soon do the zeros of 20,000 functions fall into line?</b> The picture is drawn from this project's own numbers or equations. <a href="https://hashirama1337s.github.io/projects/debruijn-newman-delta-powers/">Open it and move it yourself</a>.</p>
 
 [![DOI 10.5281/zenodo.25332220](brand/doi.svg)](https://doi.org/10.5281/zenodo.25332220) ![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
 
