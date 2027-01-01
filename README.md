@@ -1,4 +1,4 @@
-# Heat-dial bounds for the symmetric powers of Ramanujan's Delta, certified below 2 log2(m)/m up to m = 20000
+# Ramanujan's ladder: how much heat lines up the zeros of 20,000 functions
 
 **Ramanujan's Delta function builds a ladder of ever more complicated functions. We prove a limit on how much "warming" each of the first 20,000 rungs needs before all its zeros line up, and that limit falls below 0.0014 at the top.**
 
